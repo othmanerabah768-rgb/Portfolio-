@@ -178,8 +178,6 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
  <div class="card rv"><h3 data-k="hEdu"></h3><ul><li data-k="e1"></li><li data-k="e2"></li></ul></div>
 </div></section>
 
-<section id="quiz"><h2 data-k="hQz"></h2><p class="sub" data-k="sQz"></p><div class="card qz rv" id="qz"></div></section>
-
 <section id="gallery" hidden><h2 data-k="hGal"></h2><p class="sub" data-k="sGal"></p><div class="gal" id="galg"></div></section>
 <section id="videos" hidden><h2 data-k="hVid"></h2><p class="sub" data-k="sVid"></p><div class="gal" id="vidg"></div></section>
 
@@ -197,9 +195,9 @@ var NUMS=D.nums||[];
 var $=function(i){return document.getElementById(i)};
 var T={
 fr:{dir:"ltr",lb:"العربية",
- nav:[["exp","Parcours","💼"],["skills","Compétences","⚡"],["quiz","Quiz","🎯"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
+ nav:[["exp","Parcours","💼"],["skills","Compétences","⚡"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
  tag:"Disponible pour de nouvelles opportunités",
- words:["Animateur HSE","Superviseur QHSE","Prévention des risques","Formateur sécurité","Lutte contre l'incendie"],
+ words:["Animateur HSE","Prévention des risques","Formateur sécurité","Lutte contre l'incendie"],
  lead:"Rigoureux et pédagogue, j'agis sur le terrain pour prévenir les risques, former les équipes et faire vivre la culture sécurité en milieu industriel.",
  cta:"Me contacter",cta2:"Voir le terrain",
  hNum:"Chiffres clés",sNum:"Des résultats concrets, sans données personnelles.",
@@ -213,17 +211,12 @@ fr:{dir:"ltr",lb:"العربية",
  quals:["Sens du détail","Leadership","Communication et pédagogie","Réactivité et initiative"],
  hEdu:"Formation",e1:"Diplôme de Superviseur en Qualité, Hygiène, Sécurité et Environnement (22/04/2025)",e2:"Baccalauréat — Lycée Fatima Azzahra",hLang:"Langues",
  lg:[["Arabe","Langue maternelle",100],["Anglais","Avancé",85],["Français","Avancé",85]],
- hQz:"Quiz sécurité",sQz:"3 questions pour tester vos réflexes. La pédagogie, c'est mon métier.",
- qz:[{q:"Un feu d'huile ou d'essence est un feu de classe :",o:["A (solides)","B (liquides)","C (gaz)"],a:1,e:"Classe B : les liquides inflammables."},
-     {q:"Face à un début d'incendie, le premier réflexe est de :",o:["Ouvrir toutes les portes","Donner l'alarme","Filmer la scène"],a:1,e:"Alerter d'abord, puis intervenir si c'est sans danger."},
-     {q:"Dans la hiérarchie de prévention, l'EPI vient :",o:["En premier","En dernier recours","Jamais"],a:1,e:"On supprime ou réduit le risque à la source ; l'EPI protège en dernier recours."}],
- qr:"Rejouer",qs:"Score",
  hGal:"Sur le terrain",sGal:"Touchez une photo pour l'agrandir.",hVid:"En action",sVid:"Touchez pour lire la vidéo.",
  hCt:"Travaillons ensemble",ctp:"Une opportunité, une question ? Je réponds vite.",copy:"Copier l'email",copied:"Email copié ✔",share:"Partager",wa:"WhatsApp",call:"Appeler"},
 ar:{dir:"rtl",lb:"Français",
- nav:[["exp","المسار","💼"],["skills","المهارات","⚡"],["quiz","اختبار","🎯"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
+ nav:[["exp","المسار","💼"],["skills","المهارات","⚡"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
  tag:"متاح لفرص جديدة",
- words:["منشط HSE","مشرف QHSE","الوقاية من المخاطر","مكوّن في السلامة","مكافحة الحريق"],
+ words:["منشط HSE","الوقاية من المخاطر","مكوّن في السلامة","مكافحة الحريق"],
  lead:"دقيق ومحب للتكوين، أشتغل في الميدان لمنع المخاطر وتكوين الفرق وترسيخ ثقافة السلامة في الوسط الصناعي.",
  cta:"تواصل معي",cta2:"شاهد الميدان",
  hNum:"أرقام",sNum:"نتائج ملموسة بلا معطيات شخصية.",
@@ -237,11 +230,6 @@ ar:{dir:"rtl",lb:"Français",
  quals:["الدقة","القيادة","التواصل والتكوين","السرعة والمبادرة"],
  hEdu:"التكوين",e1:"دبلوم مشرف في الجودة والصحة والسلامة والبيئة (22/04/2025)",e2:"الباكالوريا — ثانوية فاطمة الزهراء",hLang:"اللغات",
  lg:[["العربية","اللغة الأم",100],["الإنجليزية","متقدم",85],["الفرنسية","متقدم",85]],
- hQz:"اختبار السلامة",sQz:"3 أسئلة لتختبر ردود فعلك. التكوين هو مهنتي.",
- qz:[{q:"حريق الزيت أو البنزين هو حريق من الصنف:",o:["A (الصلبة)","B (السوائل)","C (الغازات)"],a:1,e:"الصنف B: السوائل القابلة للاشتعال."},
-     {q:"أول رد فعل أمام بداية حريق هو:",o:["فتح كل الأبواب","إعطاء الإنذار","تصوير المشهد"],a:1,e:"نُنبّه أولا ثم نتدخل إذا لم يكن هناك خطر."},
-     {q:"فالتسلسل الوقائي، معدات الحماية الفردية (EPI) تأتي:",o:["في الأول","كحل أخير","أبدا"],a:1,e:"نزيل الخطر أو نقلّله من المصدر، والـ EPI حماية أخيرة."}],
- qr:"أعد المحاولة",qs:"النتيجة",
  hGal:"في الميدان",sGal:"المس صورة لتكبيرها.",hVid:"أثناء العمل",sVid:"المس لتشغيل الفيديو.",
  hCt:"لنشتغل معا",ctp:"فرصة أو سؤال؟ كنجاوب بسرعة.",copy:"نسخ الإيميل",copied:"تم نسخ الإيميل ✔",share:"مشاركة",wa:"واتساب",call:"اتصال"}
 };
@@ -260,14 +248,6 @@ function type(){clearTimeout(tw.tm);var w=T[cur].words,s=w[tw.i%w.length],r=$("r
 /* count up */
 function countUp(e){var raw=e.dataset.v,m=raw.match(/^(\D*)(\d+(?:[.,]\d+)?)(.*)$/);if(!m){e.textContent=raw;return}
  var to=parseFloat(m[2].replace(",",".")),t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1300),k=1-Math.pow(1-p,3);e.textContent=m[1]+Math.round(to*k)+m[3];if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
-/* quiz */
-var qs={i:0,s:0,d:0};
-function quiz(){var t=T[cur],Q=t.qz,b=$("qz");
- if(qs.i>=Q.length){var emo=qs.s===Q.length?"🏆":qs.s>0?"👏":"💪";b.innerHTML='<div class="qp">'+Q.map(function(){return '<i class="d"></i>'}).join("")+'</div><h3>'+emo+" "+t.qs+" : "+qs.s+" / "+Q.length+'</h3><button class="btn" type="button" id="qr">'+t.qr+"</button>";$("qr").onclick=function(){qs={i:0,s:0,d:0};quiz()};if(qs.s===Q.length)burst();return}
- var q=Q[qs.i];b.innerHTML='<div class="qp">'+Q.map(function(_,k){return '<i'+(k<qs.i?' class="d"':'')+"></i>"}).join("")+"</div><h3>"+esc(q.q)+"</h3>"+q.o.map(function(o,k){return '<button class="qo" type="button" data-q="'+k+'">'+esc(o)+"</button>"}).join("")+'<div class="qe"></div>';
- b.querySelectorAll(".qo").forEach(function(x){x.onclick=function(){if(qs.d)return;qs.d=1;var k=+x.dataset.q,ok=k===q.a;if(ok)qs.s++;x.classList.add(ok?"ok":"ko");if(!ok)b.querySelectorAll(".qo")[q.a].classList.add("ok");b.querySelector(".qe").textContent=(ok?"✅ ":"❌ ")+q.e;if(navigator.vibrate)try{navigator.vibrate(ok?20:[30,40,30])}catch(e){}
-  setTimeout(function(){qs.i++;qs.d=0;quiz()},1900)}})}
-function burst(){var c=["#0e8f6a","#f5a524","#1b6fa8","#e64b4b"];for(var i=0;i<40;i++){var d=document.createElement("i");d.style.cssText="position:fixed;z-index:70;width:8px;height:12px;left:50%;top:60%;background:"+c[i%4]+";border-radius:2px;pointer-events:none";document.body.appendChild(d);var a=Math.random()*Math.PI*2,v=120+Math.random()*220;d.animate([{transform:"translate(0,0) rotate(0)",opacity:1},{transform:"translate("+Math.cos(a)*v+"px,"+(Math.sin(a)*v-120)+"px) rotate("+Math.random()*720+"deg)",opacity:0}],{duration:1100,easing:"cubic-bezier(.2,.7,.3,1)"}).onfinish=function(){this.effect.target.remove()}}}
 /* lightbox */
 function openBox(h){$("lbi").innerHTML=h;$("lbx").classList.add("on")}
 function closeBox(){var v=$("lbi").querySelector("video");if(v)v.pause();$("lbx").classList.remove("on");$("lbi").innerHTML=""}
@@ -304,7 +284,7 @@ function draw(){
  if($("cp"))$("cp").onclick=function(){var done=function(){toast(t.copied)};if(navigator.clipboard)navigator.clipboard.writeText(c.email).then(done,function(){toast(c.email)});else toast(c.email)};
  if($("sh"))$("sh").onclick=function(){navigator.share({title:document.title,url:location.href}).catch(function(){})};
  document.title=cur==="ar"?"عثمان رباح — منشط HSE":"Othmane Rabah — Animateur HSE";
- tw.i=0;tw.j=0;tw.del=0;type();quiz();watch();
+ tw.i=0;tw.j=0;tw.del=0;type();watch();
 }
 /* navigation : never leave the page (works inside an iframe/preview too) */
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var id=a.getAttribute("href").slice(1),el=$(id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})});
@@ -312,7 +292,7 @@ $("lb").onclick=function(){cur=cur==="fr"?"ar":"fr";draw()};
 $("tb").onclick=function(){var n=root.dataset.theme==="dark"?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("pf-th",n)}catch(e){}};
 $("yr").textContent=new Date().getFullYear();
 /* scroll progress + active section */
-var secs=["exp","skills","quiz","gallery","contact"];
+var secs=["exp","skills","gallery","contact"];
 function onScroll(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$("pg").style.transform="scaleX("+Math.min(1,p)+")";
  var act="";secs.forEach(function(s){var e=$(s);if(e&&!e.hidden&&e.getBoundingClientRect().top<window.innerHeight*.4)act=s});
  document.querySelectorAll("[data-s]").forEach(function(a){a.classList.toggle("on",a.dataset.s===act)})}

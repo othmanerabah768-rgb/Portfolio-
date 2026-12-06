@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Othmane Rabah — Animateur HSE</title>
+<meta name="description" content="Portfolio d'Othmane Rabah, animateur HSE / QHSE à Casablanca : prévention, formation, lutte contre l'incendie.">
+<meta property="og:title" content="Othmane Rabah — Animateur HSE">
+<meta property="og:description" content="Prévention des risques, formations sécurité, lutte contre l'incendie.">
+<style>
+:root{--bg:#f4f7f6;--bg2:#e9f1ee;--card:#ffffffd9;--ink:#0f1f1a;--mut:#58706a;--acc:#0e8f6a;--acc2:#dff3ea;--hot:#f5a524;--line:#d6e2de;--sh:0 10px 30px #0b2a2133;--r:20px;--g1:#0b3d3a;--g2:#0e8f6a;--g3:#1b6fa8}
+:root[data-theme=dark]{--bg:#0a1412;--bg2:#0f1d19;--card:#13231fcc;--ink:#e9f4f0;--mut:#93aca5;--acc:#3fd2a0;--acc2:#16322a;--hot:#ffbf47;--line:#233a33;--sh:0 10px 30px #0008}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;padding-bottom:78px}
+@media(min-width:760px){body{padding-bottom:0}}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+#pg{position:fixed;top:0;inset-inline:0;height:3px;z-index:30;background:linear-gradient(90deg,var(--g2),var(--hot));transform-origin:left;transform:scaleX(0)}
+html[dir=rtl] #pg{transform-origin:right}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:10px;height:56px}
+header b{white-space:nowrap}
+nav.d{display:none;gap:4px;margin-inline-start:auto}
+nav.d a{text-decoration:none;color:var(--mut);padding:6px 12px;border-radius:99px;font-size:14px;transition:.2s}
+nav.d a:hover,nav.d a.on{background:var(--acc2);color:var(--acc)}
+@media(min-width:760px){nav.d{display:flex}}
+.sp{margin-inline-start:auto}
+@media(min-width:760px){.sp{margin-inline-start:0}}
+.ib{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;min-width:38px;height:38px;padding:0 12px;font:inherit;font-size:14px;cursor:pointer;transition:.2s}
+.ib:hover{transform:translateY(-1px);border-color:var(--acc)}
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:46px 0 56px;background:radial-gradient(1200px 500px at 85% -10%,#0e8f6a33,transparent),radial-gradient(900px 500px at -10% 20%,#1b6fa833,transparent)}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;animation:fl 14s ease-in-out infinite}
+.b1{width:260px;height:260px;background:#0e8f6a;top:-60px;inset-inline-end:-40px}
+.b2{width:220px;height:220px;background:#f5a524;bottom:-70px;inset-inline-start:-50px;animation-delay:-5s;opacity:.28}
+@keyframes fl{50%{transform:translate(24px,-20px) scale(1.08)}}
+.hg{position:relative;display:grid;gap:30px;align-items:center}
+@media(min-width:800px){.hg{grid-template-columns:1.25fr 1fr}}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--acc2);color:var(--acc);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:700}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 var(--acc);animation:pu 1.8s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 9px #0000}100%{box-shadow:0 0 0 0 #0000}}
+h1{font-size:clamp(34px,8vw,58px);line-height:1.08;margin:14px 0 8px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--g2),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(18px,4vw,24px);font-weight:700;color:var(--acc);min-height:1.6em}
+.role::after{content:"";display:inline-block;width:2px;height:1em;background:var(--hot);margin-inline-start:4px;vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mut);margin:14px 0 22px;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:99px;text-decoration:none;font-weight:700;font-size:15px;background:linear-gradient(135deg,var(--g2),var(--g3));color:#fff;border:0;cursor:pointer;font-family:inherit;box-shadow:0 8px 20px #0e8f6a44;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:var(--card);color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
+.btn.w{background:#25a244;box-shadow:0 8px 20px #25a24455}
+.pw{position:relative;justify-self:center;width:min(300px,76vw);aspect-ratio:1;perspective:700px}
+.ph{position:absolute;inset:12%;width:76%;height:76%;border-radius:50%;object-fit:cover;border:5px solid var(--card);box-shadow:var(--sh);transition:transform .15s}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--acc);opacity:.45;animation:sp 40s linear infinite}
+.orb{position:absolute;inset:0;animation:sp 22s linear infinite}
+.orb span{position:absolute;width:44px;height:44px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);border-radius:50%;font-size:22px;box-shadow:var(--sh);animation:sp 22s linear infinite reverse}
+.orb span:nth-child(1){top:-4px;left:calc(50% - 22px)}
+.orb span:nth-child(2){right:-4px;top:calc(50% - 22px)}
+.orb span:nth-child(3){bottom:-4px;left:calc(50% - 22px)}
+.orb span:nth-child(4){left:-4px;top:calc(50% - 22px)}
+@keyframes sp{to{transform:rotate(360deg)}}
+.noph .ph{display:none}
+/* SECTIONS */
+section{padding:44px 0}
+h2{font-size:clamp(24px,5vw,32px);margin-bottom:6px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin-bottom:22px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--sh)}
+.num{font-size:clamp(38px,9vw,50px);font-weight:800;line-height:1.1;background:linear-gradient(90deg,var(--g2),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl{color:var(--mut);font-size:14px;margin-top:4px}
+.card.n{transition:.25s}
+.card.n:hover{transform:translateY(-4px) rotate(-.6deg)}
+/* timeline */
+.tl{position:relative;border-inline-start:2px solid var(--line);margin-inline-start:10px;padding-inline-start:22px;display:grid;gap:20px}
+.job{position:relative}
+.job::before{content:"";position:absolute;inset-inline-start:-31px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--acc);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--acc)}
+.job h3{font-size:18px}
+.meta{color:var(--mut);font-size:14px;margin:2px 0 8px}
+ul{padding-inline-start:20px}
+li{margin:6px 0}
+.more{margin-top:8px;background:none;border:0;color:var(--acc);font:inherit;font-weight:700;cursor:pointer;padding:4px 0}
+.job ul li:nth-child(n+4){display:none}
+.job.open ul li{display:list-item}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--acc2);border-radius:99px;padding:7px 15px;font-size:14px;transition:.2s;cursor:default}
+.chip:hover{background:var(--acc);color:#fff;transform:translateY(-2px) scale(1.04)}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.lb{margin:10px 0}
+.lb div{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--g2),var(--hot));transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+/* quiz */
+.qz h3{font-size:19px;margin-bottom:12px}
+.qo{display:block;width:100%;text-align:start;margin:8px 0;padding:13px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;transition:.2s}
+.qo:hover:not([disabled]){border-color:var(--acc);transform:translateX(4px)}
+html[dir=rtl] .qo:hover:not([disabled]){transform:translateX(-4px)}
+.qo.ok{background:#1f9d6a;border-color:#1f9d6a;color:#fff}
+.qo.ko{background:#d64545;border-color:#d64545;color:#fff;animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qp{display:flex;gap:6px;margin-bottom:14px}
+.qp i{flex:1;height:6px;border-radius:9px;background:var(--line)}
+.qp i.d{background:var(--acc)}
+.qe{margin-top:10px;color:var(--mut);font-size:14px;min-height:22px}
+/* gallery */
+.gal{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.gi{position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in;border:1px solid var(--line);background:#000;box-shadow:var(--sh)}
+.gi img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .5s}
+.gi:hover img{transform:scale(1.07)}
+.gi figcaption{position:absolute;inset-inline:0;bottom:0;padding:26px 14px 12px;color:#fff;font-size:14px;background:linear-gradient(transparent,#000b)}
+.vi{cursor:pointer}
+.vi .pl{position:absolute;inset:0;display:grid;place-items:center}
+.vi .pl b{width:58px;height:58px;border-radius:50%;background:#ffffffd9;color:#0b3d3a;display:grid;place-items:center;font-size:22px;padding-inline-start:4px;box-shadow:0 6px 20px #0008;transition:.25s}
+.vi:hover .pl b{transform:scale(1.15)}
+.lbx{position:fixed;inset:0;z-index:50;background:#000d;display:none;place-items:center;padding:16px}
+.lbx.on{display:grid}
+.lbx>div{max-width:min(94vw,900px);max-height:88vh;display:grid;gap:8px}
+.lbx img,.lbx video{max-width:100%;max-height:80vh;border-radius:14px;margin:auto;display:block}
+.lbx p{color:#fff;text-align:center;font-size:14px}
+.lbx button{position:absolute;top:14px;inset-inline-end:14px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer}
+/* contact */
+.ct{text-align:center;background:linear-gradient(135deg,var(--g1),var(--g3));color:#fff;border:0}
+.ct p{opacity:.9;margin-bottom:16px}
+.ct .btns{justify-content:center}
+.ct .btn.o{background:#ffffff22;color:#fff;border-color:#ffffff55}
+.ct .btn:not(.o):not(.w){background:#fff;color:#0b3d3a;box-shadow:none}
+footer{padding:26px 0 40px;text-align:center;color:var(--mut);font-size:14px}
+/* bottom nav */
+.bn{position:fixed;bottom:10px;inset-inline:12px;z-index:25;display:flex;justify-content:space-around;background:var(--card);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:6px;box-shadow:var(--sh)}
+@media(min-width:760px){.bn{display:none}}
+.bn a{text-decoration:none;display:grid;justify-items:center;gap:0;padding:6px 10px;border-radius:16px;font-size:11px;color:var(--mut);min-width:60px;transition:.2s}
+.bn a b{font-size:19px;font-weight:400}
+.bn a.on{background:var(--acc2);color:var(--acc)}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:#111;color:#fff;padding:10px 18px;border-radius:99px;font-size:14px;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+[hidden]{display:none!important}
+html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<header class="top"><div class="wrap">
+<b class="nm">Othmane Rabah</b>
+<nav class="d" id="nav"></nav>
+<span class="sp"></span>
+<button class="ib" id="tb" type="button" aria-label="Thème">🌓</button>
+<button class="ib" id="lb" type="button">العربية</button>
+</div></header>
+
+<div class="hero"><i class="blob b1"></i><i class="blob b2"></i>
+<div class="wrap hg">
+ <div>
+  <span class="tag"><i></i><span data-k="tag"></span></span>
+  <h1><span class="nm">Othmane Rabah</span></h1>
+  <div class="role" id="role"></div>
+  <p class="lead" data-k="lead"></p>
+  <div class="btns" id="hb"></div>
+ </div>
+ <div class="pw" id="pw"><div class="ring"></div><div class="orb"><span>🦺</span><span>🧯</span><span>⛑️</span><span>🛡️</span></div><img class="ph" id="ph" alt=""></div>
+</div></div>
+
+<main class="wrap">
+<section id="numbers" hidden><h2 data-k="hNum"></h2><p class="sub" data-k="sNum"></p><div class="grid" id="numgrid"></div></section>
+
+<section id="exp"><h2 data-k="hExp"></h2><p class="sub" data-k="sExp"></p><div class="tl">
+ <div class="card job rv"><h3>Animateur HSE — IMACAB</h3><div class="meta" data-k="m1"></div><ul data-l="j1"></ul><button class="more" type="button"></button></div>
+ <div class="card job rv"><h3 data-k="t2"></h3><div class="meta" data-k="m2"></div><ul data-l="j2"></ul><button class="more" type="button"></button></div>
+</div></section>
+
+<section id="skills"><h2 data-k="hSk"></h2><p class="sub" data-k="sSk"></p><div class="two">
+ <div class="card rv"><h3 data-k="sk1"></h3><br><div class="chips" data-c="skills"></div></div>
+ <div class="card rv"><h3 data-k="sk2"></h3><br><div class="chips" data-c="quals"></div></div>
+ <div class="card rv"><h3 data-k="hLang"></h3><div id="langs"></div></div>
+ <div class="card rv"><h3 data-k="hEdu"></h3><ul><li data-k="e1"></li><li data-k="e2"></li></ul></div>
+</div></section>
+
+<section id="quiz"><h2 data-k="hQz"></h2><p class="sub" data-k="sQz"></p><div class="card qz rv" id="qz"></div></section>
+
+<section id="gallery" hidden><h2 data-k="hGal"></h2><p class="sub" data-k="sGal"></p><div class="gal" id="galg"></div></section>
+<section id="videos" hidden><h2 data-k="hVid"></h2><p class="sub" data-k="sVid"></p><div class="gal" id="vidg"></div></section>
+
+<section id="contact"><div class="card ct rv"><h2 data-k="hCt"></h2><p data-k="ctp"></p><div class="btns" id="ctb"></div></div></section>
+</main>
+<footer>© <span id="yr"></span> <span class="nm">Othmane Rabah</span> · Casablanca</footer>
+
+<nav class="bn" id="bn"></nav>
+<div class="lbx" id="lbx"><button type="button" id="lbc">✕</button><div id="lbi"></div></div>
+<div class="toast" id="ts"></div>
+
+<script>
+var D={"name": "Othmane Rabah", "lang": "fr", "photo": "portrait.jpg", "nums": [], "gallery": [{"src": "incendie.jpg", "fr": "Équipements de lutte contre l'incendie", "ar": "معدات مكافحة الحريق"}, {"src": "equipe.jpg", "fr": "Avec l'équipe", "ar": "مع الفريق"}], "videos": [{"src": "alarme-incendie.mp4", "poster": "alarme-incendie.jpg", "fr": "Contrôle du système d'alarme incendie", "ar": "مراقبة منظومة إنذار الحريق"}, {"src": "incendie-formation.mp4", "poster": "incendie-formation.jpg", "fr": "Formation à la lutte contre l'incendie", "ar": "تكوين في مكافحة الحريق"}, {"src": "premiers-secours.mp4", "poster": "premiers-secours.jpg", "fr": "Formation aux premiers secours", "ar": "تكوين في الإسعافات الأولية"}, {"src": "immobilisation.mp4", "poster": "immobilisation.jpg", "fr": "Exercice d'immobilisation d'un blessé", "ar": "تمرين تثبيت مصاب"}], "contact": {"phone": "0695046645", "email": "othmanerabah768@gmail.com"}};
+var NUMS=D.nums||[];
+var $=function(i){return document.getElementById(i)};
+var T={
+fr:{dir:"ltr",lb:"العربية",
+ nav:[["exp","Parcours","💼"],["skills","Compétences","⚡"],["quiz","Quiz","🎯"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
+ tag:"Disponible pour de nouvelles opportunités",
+ words:["Animateur HSE","Superviseur QHSE","Prévention des risques","Formateur sécurité","Lutte contre l'incendie"],
+ lead:"Rigoureux et pédagogue, j'agis sur le terrain pour prévenir les risques, former les équipes et faire vivre la culture sécurité en milieu industriel.",
+ cta:"Me contacter",cta2:"Voir le terrain",
+ hNum:"Chiffres clés",sNum:"Des résultats concrets, sans données personnelles.",
+ hExp:"Parcours",sExp:"Du terrain, de la formation et de la prévention.",m1:"Casablanca, Maroc · 08/2025 – Présent",
+ t2:"Stagiaire Animateur HSE — Art Service Pro",m2:"Agadir, Maroc · 24/04/2025 – 24/05/2025",
+ more:"Voir tout ▾",less:"Réduire ▴",
+ j1:["Veiller à l'application des règles HSE dans l'usine","Identifier les risques professionnels et proposer des actions de prévention","Contrôler le port des EPI","Réaliser des inspections HSE et signaler les situations dangereuses","Participer aux enquêtes d'incidents et au suivi des actions correctives","Animer des formations sécurité pour les nouveaux opérateurs","Suivre et contrôler le système de lutte contre l'incendie (extincteurs, RIA, alarmes)"],
+ j2:["Mise en œuvre des règles HSE sur les chantiers","Sensibilisation des ouvriers aux bonnes pratiques","Vérification du port des EPI","Identification des risques et signalement des situations dangereuses","Participation aux inspections et réunions HSE","Aide au suivi des incidents et des actions correctives"],
+ hSk:"Compétences",sSk:"Ce que j'apporte à une équipe.",sk1:"Compétences",sk2:"Qualités",
+ skills:["Microsoft Office","Gestion de chantier","Proactivité","Sécurisation des chantiers","Gestion des priorités","Inspections HSE","Animation de formations","Lutte contre l'incendie"],
+ quals:["Sens du détail","Leadership","Communication et pédagogie","Réactivité et initiative"],
+ hEdu:"Formation",e1:"Diplôme de Superviseur en Qualité, Hygiène, Sécurité et Environnement (22/04/2025)",e2:"Baccalauréat — Lycée Fatima Azzahra",hLang:"Langues",
+ lg:[["Arabe","Langue maternelle",100],["Anglais","Avancé",85],["Français","Avancé",85]],
+ hQz:"Quiz sécurité",sQz:"3 questions pour tester vos réflexes. La pédagogie, c'est mon métier.",
+ qz:[{q:"Un feu d'huile ou d'essence est un feu de classe :",o:["A (solides)","B (liquides)","C (gaz)"],a:1,e:"Classe B : les liquides inflammables."},
+     {q:"Face à un début d'incendie, le premier réflexe est de :",o:["Ouvrir toutes les portes","Donner l'alarme","Filmer la scène"],a:1,e:"Alerter d'abord, puis intervenir si c'est sans danger."},
+     {q:"Dans la hiérarchie de prévention, l'EPI vient :",o:["En premier","En dernier recours","Jamais"],a:1,e:"On supprime ou réduit le risque à la source ; l'EPI protège en dernier recours."}],
+ qr:"Rejouer",qs:"Score",
+ hGal:"Sur le terrain",sGal:"Touchez une photo pour l'agrandir.",hVid:"En action",sVid:"Touchez pour lire la vidéo.",
+ hCt:"Travaillons ensemble",ctp:"Une opportunité, une question ? Je réponds vite.",copy:"Copier l'email",copied:"Email copié ✔",share:"Partager",wa:"WhatsApp",call:"Appeler"},
+ar:{dir:"rtl",lb:"Français",
+ nav:[["exp","المسار","💼"],["skills","المهارات","⚡"],["quiz","اختبار","🎯"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
+ tag:"متاح لفرص جديدة",
+ words:["منشط HSE","مشرف QHSE","الوقاية من المخاطر","مكوّن في السلامة","مكافحة الحريق"],
+ lead:"دقيق ومحب للتكوين، أشتغل في الميدان لمنع المخاطر وتكوين الفرق وترسيخ ثقافة السلامة في الوسط الصناعي.",
+ cta:"تواصل معي",cta2:"شاهد الميدان",
+ hNum:"أرقام",sNum:"نتائج ملموسة بلا معطيات شخصية.",
+ hExp:"المسار",sExp:"ميدان، تكوين، ووقاية.",m1:"الدار البيضاء، المغرب · 08/2025 – إلى اليوم",
+ t2:"متدرب منشط HSE — Art Service Pro",m2:"أكادير، المغرب · 24/04/2025 – 24/05/2025",
+ more:"عرض الكل ▾",less:"تقليص ▴",
+ j1:["السهر على تطبيق قواعد الصحة والسلامة والبيئة بالمصنع","تحديد المخاطر المهنية واقتراح إجراءات وقائية","مراقبة ارتداء معدات الحماية الفردية","إجراء تفتيشات HSE والتبليغ عن الحالات الخطرة","المشاركة في التحقيق في الحوادث ومتابعة الإجراءات التصحيحية","تنشيط تكوينات السلامة للمشغلين الجدد","متابعة ومراقبة منظومة مكافحة الحريق (طفايات، RIA، إنذارات)"],
+ j2:["تطبيق قواعد HSE في الأوراش","توعية العمال بأحسن ممارسات السلامة","التحقق من ارتداء معدات الحماية","تحديد المخاطر والتبليغ عن الحالات الخطرة","المشاركة في التفتيشات واجتماعات HSE","المساعدة في متابعة الحوادث والإجراءات التصحيحية"],
+ hSk:"المهارات",sSk:"ما أقدمه للفريق.",sk1:"المهارات",sk2:"الصفات",
+ skills:["Microsoft Office","تدبير الأوراش","المبادرة","تأمين الأوراش","تدبير الأولويات","تفتيشات HSE","تنشيط التكوينات","مكافحة الحريق"],
+ quals:["الدقة","القيادة","التواصل والتكوين","السرعة والمبادرة"],
+ hEdu:"التكوين",e1:"دبلوم مشرف في الجودة والصحة والسلامة والبيئة (22/04/2025)",e2:"الباكالوريا — ثانوية فاطمة الزهراء",hLang:"اللغات",
+ lg:[["العربية","اللغة الأم",100],["الإنجليزية","متقدم",85],["الفرنسية","متقدم",85]],
+ hQz:"اختبار السلامة",sQz:"3 أسئلة لتختبر ردود فعلك. التكوين هو مهنتي.",
+ qz:[{q:"حريق الزيت أو البنزين هو حريق من الصنف:",o:["A (الصلبة)","B (السوائل)","C (الغازات)"],a:1,e:"الصنف B: السوائل القابلة للاشتعال."},
+     {q:"أول رد فعل أمام بداية حريق هو:",o:["فتح كل الأبواب","إعطاء الإنذار","تصوير المشهد"],a:1,e:"نُنبّه أولا ثم نتدخل إذا لم يكن هناك خطر."},
+     {q:"فالتسلسل الوقائي، معدات الحماية الفردية (EPI) تأتي:",o:["في الأول","كحل أخير","أبدا"],a:1,e:"نزيل الخطر أو نقلّله من المصدر، والـ EPI حماية أخيرة."}],
+ qr:"أعد المحاولة",qs:"النتيجة",
+ hGal:"في الميدان",sGal:"المس صورة لتكبيرها.",hVid:"أثناء العمل",sVid:"المس لتشغيل الفيديو.",
+ hCt:"لنشتغل معا",ctp:"فرصة أو سؤال؟ كنجاوب بسرعة.",copy:"نسخ الإيميل",copied:"تم نسخ الإيميل ✔",share:"مشاركة",wa:"واتساب",call:"اتصال"}
+};
+var cur=D.lang==="ar"?"ar":"fr";
+var root=document.documentElement;
+try{var th=localStorage.getItem("pf-th");if(th)root.dataset.theme=th}catch(e){}
+if(!root.dataset.theme)root.dataset.theme=(window.matchMedia&&matchMedia("(prefers-color-scheme:dark)").matches)?"dark":"light";
+function toast(m){var t=$("ts");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove("on")},1800)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+/* typewriter */
+var tw={i:0,j:0,del:0,tm:0};
+function type(){clearTimeout(tw.tm);var w=T[cur].words,s=w[tw.i%w.length],r=$("role");
+ if(!tw.del){tw.j++;r.textContent=s.slice(0,tw.j);if(tw.j>=s.length){tw.del=1;tw.tm=setTimeout(type,1500);return}}
+ else{tw.j--;r.textContent=s.slice(0,tw.j);if(tw.j<=0){tw.del=0;tw.i++}}
+ tw.tm=setTimeout(type,tw.del?35:75)}
+/* count up */
+function countUp(e){var raw=e.dataset.v,m=raw.match(/^(\D*)(\d+(?:[.,]\d+)?)(.*)$/);if(!m){e.textContent=raw;return}
+ var to=parseFloat(m[2].replace(",",".")),t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1300),k=1-Math.pow(1-p,3);e.textContent=m[1]+Math.round(to*k)+m[3];if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
+/* quiz */
+var qs={i:0,s:0,d:0};
+function quiz(){var t=T[cur],Q=t.qz,b=$("qz");
+ if(qs.i>=Q.length){var emo=qs.s===Q.length?"🏆":qs.s>0?"👏":"💪";b.innerHTML='<div class="qp">'+Q.map(function(){return '<i class="d"></i>'}).join("")+'</div><h3>'+emo+" "+t.qs+" : "+qs.s+" / "+Q.length+'</h3><button class="btn" type="button" id="qr">'+t.qr+"</button>";$("qr").onclick=function(){qs={i:0,s:0,d:0};quiz()};if(qs.s===Q.length)burst();return}
+ var q=Q[qs.i];b.innerHTML='<div class="qp">'+Q.map(function(_,k){return '<i'+(k<qs.i?' class="d"':'')+"></i>"}).join("")+"</div><h3>"+esc(q.q)+"</h3>"+q.o.map(function(o,k){return '<button class="qo" type="button" data-q="'+k+'">'+esc(o)+"</button>"}).join("")+'<div class="qe"></div>';
+ b.querySelectorAll(".qo").forEach(function(x){x.onclick=function(){if(qs.d)return;qs.d=1;var k=+x.dataset.q,ok=k===q.a;if(ok)qs.s++;x.classList.add(ok?"ok":"ko");if(!ok)b.querySelectorAll(".qo")[q.a].classList.add("ok");b.querySelector(".qe").textContent=(ok?"✅ ":"❌ ")+q.e;if(navigator.vibrate)try{navigator.vibrate(ok?20:[30,40,30])}catch(e){}
+  setTimeout(function(){qs.i++;qs.d=0;quiz()},1900)}})}
+function burst(){var c=["#0e8f6a","#f5a524","#1b6fa8","#e64b4b"];for(var i=0;i<40;i++){var d=document.createElement("i");d.style.cssText="position:fixed;z-index:70;width:8px;height:12px;left:50%;top:60%;background:"+c[i%4]+";border-radius:2px;pointer-events:none";document.body.appendChild(d);var a=Math.random()*Math.PI*2,v=120+Math.random()*220;d.animate([{transform:"translate(0,0) rotate(0)",opacity:1},{transform:"translate("+Math.cos(a)*v+"px,"+(Math.sin(a)*v-120)+"px) rotate("+Math.random()*720+"deg)",opacity:0}],{duration:1100,easing:"cubic-bezier(.2,.7,.3,1)"}).onfinish=function(){this.effect.target.remove()}}}
+/* lightbox */
+function openBox(h){$("lbi").innerHTML=h;$("lbx").classList.add("on")}
+function closeBox(){var v=$("lbi").querySelector("video");if(v)v.pause();$("lbx").classList.remove("on");$("lbi").innerHTML=""}
+$("lbc").onclick=closeBox;$("lbx").onclick=function(e){if(e.target===$("lbx"))closeBox()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeBox()});
+/* reveal + bars */
+var io=("IntersectionObserver"in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add("in");e.target.querySelectorAll("[data-v]").forEach(countUp);e.target.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"});io.unobserve(e.target)})},{threshold:.15}):null;
+function watch(){document.querySelectorAll(".rv:not(.in)").forEach(function(e){if(io)io.observe(e);else{e.classList.add("in");e.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"})}})}
+function waNum(p){var d=p.replace(/\D/g,"");if(d.indexOf("00")===0)d=d.slice(2);else if(d.charAt(0)==="0")d="212"+d.slice(1);return d}
+function draw(){
+ var t=T[cur];
+ root.lang=cur;root.dir=t.dir;$("lb").textContent=t.lb;
+ var navh=t.nav.map(function(n){return '<a href="#'+n[0]+'" data-s="'+n[0]+'">'+n[1]+"</a>"}).join("");$("nav").innerHTML=navh;
+ $("bn").innerHTML=t.nav.map(function(n){return '<a href="#'+n[0]+'" data-s="'+n[0]+'"><b>'+n[2]+"</b>"+n[1]+"</a>"}).join("");
+ document.querySelectorAll("[data-k]").forEach(function(e){if(t[e.dataset.k]!=null)e.textContent=t[e.dataset.k]});
+ document.querySelectorAll("[data-l]").forEach(function(e){e.innerHTML=t[e.dataset.l].map(function(x){return "<li>"+esc(x)+"</li>"}).join("")});
+ document.querySelectorAll("[data-c]").forEach(function(e){e.innerHTML=t[e.dataset.c].map(function(x){return '<span class="chip">'+esc(x)+"</span>"}).join("")});
+ document.querySelectorAll(".job").forEach(function(j){var b=j.querySelector(".more"),n=j.querySelectorAll("li").length;b.hidden=n<=3;b.textContent=j.classList.contains("open")?t.less:t.more;b.onclick=function(){j.classList.toggle("open");b.textContent=j.classList.contains("open")?t.less:t.more}});
+ $("langs").innerHTML=t.lg.map(function(l){return '<div class="lb"><div><b>'+l[0]+"</b><span>"+l[1]+'</span></div><div class="bar"><i data-w="'+l[2]+'"></i></div></div>'}).join("");
+ var n=$("numgrid");n.innerHTML=NUMS.map(function(x){return '<div class="card n rv"><div class="num" data-v="'+esc(x.v)+'">'+esc(x.v)+'</div><div class="nl">'+esc(x[cur]||x.fr)+"</div></div>"}).join("");$("numbers").hidden=!NUMS.length;
+ var ph=$("ph");if(D.photo){ph.src=D.photo;$("pw").classList.remove("noph")}else $("pw").classList.add("noph");
+ document.querySelectorAll(".nm").forEach(function(e){e.textContent=D.name||"Othmane Rabah"});
+ var g=D.gallery||[];$("galg").innerHTML=g.map(function(x,i){return '<figure class="gi rv" data-i="'+i+'"><img src="'+x.src+'" alt="" loading="lazy"><figcaption>'+esc(x[cur]||x.fr||"")+"</figcaption></figure>"}).join("");$("gallery").hidden=!g.length;
+ $("galg").querySelectorAll(".gi").forEach(function(f){f.onclick=function(){var x=g[+f.dataset.i];openBox('<img src="'+x.src+'" alt=""><p>'+esc(x[cur]||x.fr||"")+"</p>")}});
+ var vs=D.videos||[];$("vidg").innerHTML=vs.map(function(x,i){return '<figure class="gi vi rv" data-i="'+i+'"><img src="'+x.poster+'" alt=""><div class="pl"><b>▶</b></div><figcaption>'+esc(x[cur]||x.fr)+"</figcaption></figure>"}).join("");$("videos").hidden=!vs.length;
+ $("vidg").querySelectorAll(".vi").forEach(function(f){f.onclick=function(){var x=vs[+f.dataset.i];openBox('<video controls autoplay playsinline src="'+x.src+'"></video><p>'+esc(x[cur]||x.fr)+"</p>")}});
+ var c=D.contact||{},h="",hb="";
+ if(c.phone){var wn=waNum(c.phone);hb+='<a class="btn w" href="https://wa.me/'+wn+'" target="_blank" rel="noopener">💬 '+t.wa+"</a>";h+='<a class="btn w" href="https://wa.me/'+wn+'" target="_blank" rel="noopener">💬 '+t.wa+'</a><a class="btn" href="tel:+'+wn+'">📞 '+t.call+"</a>"}
+ if(c.email)h+='<button class="btn o" type="button" id="cp">📋 '+t.copy+"</button>";
+ if(c.linkedin)h+='<a class="btn o" href="'+esc(c.linkedin)+'" target="_blank" rel="noopener">in LinkedIn</a>';
+ if(navigator.share&&location.protocol.indexOf("http")===0)h+='<button class="btn o" type="button" id="sh">🔗 '+t.share+"</button>";
+ $("ctb").innerHTML=h;$("contact").hidden=!h&&!c.email;
+ $("hb").innerHTML=(h?'<a class="btn" href="#contact">'+t.cta+"</a>":"")+(hb?hb:"")+'<a class="btn o" href="#'+((D.gallery||[]).length?"gallery":"skills")+'">'+t.cta2+"</a>";
+ if($("cp"))$("cp").onclick=function(){var done=function(){toast(t.copied)};if(navigator.clipboard)navigator.clipboard.writeText(c.email).then(done,function(){toast(c.email)});else toast(c.email)};
+ if($("sh"))$("sh").onclick=function(){navigator.share({title:document.title,url:location.href}).catch(function(){})};
+ document.title=cur==="ar"?"عثمان رباح — منشط HSE":"Othmane Rabah — Animateur HSE";
+ tw.i=0;tw.j=0;tw.del=0;type();quiz();watch();
+}
+/* navigation : never leave the page (works inside an iframe/preview too) */
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var id=a.getAttribute("href").slice(1),el=$(id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})});
+$("lb").onclick=function(){cur=cur==="fr"?"ar":"fr";draw()};
+$("tb").onclick=function(){var n=root.dataset.theme==="dark"?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("pf-th",n)}catch(e){}};
+$("yr").textContent=new Date().getFullYear();
+/* scroll progress + active section */
+var secs=["exp","skills","quiz","gallery","contact"];
+function onScroll(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$("pg").style.transform="scaleX("+Math.min(1,p)+")";
+ var act="";secs.forEach(function(s){var e=$(s);if(e&&!e.hidden&&e.getBoundingClientRect().top<window.innerHeight*.4)act=s});
+ document.querySelectorAll("[data-s]").forEach(function(a){a.classList.toggle("on",a.dataset.s===act)})}
+window.addEventListener("scroll",onScroll,{passive:true});
+/* photo tilt */
+var pw=$("pw");function tilt(x,y){var r=pw.getBoundingClientRect(),dx=(x-r.left)/r.width-.5,dy=(y-r.top)/r.height-.5;$("ph").style.transform="rotateY("+dx*18+"deg) rotateX("+-dy*18+"deg)"}
+pw.addEventListener("pointermove",function(e){tilt(e.clientX,e.clientY)});pw.addEventListener("pointerleave",function(){$("ph").style.transform=""});
+draw();onScroll();
+</script>
+</body>
+</html>

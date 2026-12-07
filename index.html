@@ -111,6 +111,7 @@ html[dir=rtl] .qo:hover:not([disabled]){transform:translateX(-4px)}
 .gi img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .5s}
 .gi:hover img{transform:scale(1.07)}
 .gi figcaption{position:absolute;inset-inline:0;bottom:0;padding:26px 14px 12px;color:#fff;font-size:14px;background:linear-gradient(transparent,#000b)}
+.ci img{aspect-ratio:4/3;object-fit:cover;object-position:center;background:#fff}
 .vi{cursor:pointer}
 .vi .pl{position:absolute;inset:0;display:grid;place-items:center}
 .vi .pl b{width:58px;height:58px;border-radius:50%;background:#ffffffd9;color:#0b3d3a;display:grid;place-items:center;font-size:22px;padding-inline-start:4px;box-shadow:0 6px 20px #0008;transition:.25s}
@@ -178,6 +179,8 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
  <div class="card rv"><h3 data-k="hEdu"></h3><ul><li data-k="e1"></li><li data-k="e2"></li></ul></div>
 </div></section>
 
+<section id="certs" hidden><h2 data-k="hCe"></h2><p class="sub" data-k="sCe"></p><div class="gal" id="ceg"></div></section>
+
 <section id="gallery" hidden><h2 data-k="hGal"></h2><p class="sub" data-k="sGal"></p><div class="gal" id="galg"></div></section>
 <section id="videos" hidden><h2 data-k="hVid"></h2><p class="sub" data-k="sVid"></p><div class="gal" id="vidg"></div></section>
 
@@ -190,12 +193,12 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
 <div class="toast" id="ts"></div>
 
 <script>
-var D={"name": "Othmane Rabah", "lang": "fr", "photo": "portrait.jpg", "nums": [], "gallery": [{"src": "incendie.jpg", "fr": "Équipements de lutte contre l'incendie", "ar": "معدات مكافحة الحريق"}, {"src": "equipe.jpg", "fr": "Avec l'équipe", "ar": "مع الفريق"}], "videos": [{"src": "alarme-incendie.mp4", "poster": "alarme-incendie.jpg", "fr": "Contrôle du système d'alarme incendie", "ar": "مراقبة منظومة إنذار الحريق"}, {"src": "incendie-formation.mp4", "poster": "incendie-formation.jpg", "fr": "Formation à la lutte contre l'incendie", "ar": "تكوين في مكافحة الحريق"}, {"src": "premiers-secours.mp4", "poster": "premiers-secours.jpg", "fr": "Formation aux premiers secours", "ar": "تكوين في الإسعافات الأولية"}, {"src": "immobilisation.mp4", "poster": "immobilisation.jpg", "fr": "Exercice d'immobilisation d'un blessé", "ar": "تمرين تثبيت مصاب"}], "contact": {"phone": "0695046645", "email": "othmanerabah768@gmail.com"}};
+var D={"name": "Othmane Rabah", "lang": "fr", "photo": "portrait.jpg", "nums": [], "gallery": [{"src": "incendie.jpg", "fr": "Équipements de lutte contre l'incendie", "ar": "معدات مكافحة الحريق"}, {"src": "equipe.jpg", "fr": "Avec l'équipe", "ar": "مع الفريق"}], "videos": [{"src": "alarme-incendie.mp4", "poster": "alarme-incendie.jpg", "fr": "Contrôle du système d'alarme incendie", "ar": "مراقبة منظومة إنذار الحريق"}, {"src": "incendie-formation.mp4", "poster": "incendie-formation.jpg", "fr": "Formation à la lutte contre l'incendie", "ar": "تكوين في مكافحة الحريق"}, {"src": "premiers-secours.mp4", "poster": "premiers-secours.jpg", "fr": "Formation aux premiers secours", "ar": "تكوين في الإسعافات الأولية"}, {"src": "immobilisation.mp4", "poster": "immobilisation.jpg", "fr": "Exercice d'immobilisation d'un blessé", "ar": "تمرين تثبيت مصاب"}], "certs": [{"src": "cert-seconde-intervention.jpg", "fr": "Équipier de Seconde Intervention · PROMANAG · 02 octobre 2026", "ar": "Équipier de Seconde Intervention (التدخل الثاني) · PROMANAG · 02 أكتوبر 2026"}, {"src": "attestation-evacuation.jpg", "fr": "Exercices d’évacuation · PROMANAG · 26 octobre 2026", "ar": "تمارين الإخلاء · PROMANAG · 26 أكتوبر 2026"}], "contact": {"phone": "0695046645", "email": "othmanerabah768@gmail.com"}};
 var NUMS=D.nums||[];
 var $=function(i){return document.getElementById(i)};
 var T={
 fr:{dir:"ltr",lb:"العربية",
- nav:[["exp","Parcours","💼"],["skills","Compétences","⚡"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
+ nav:[["exp","Parcours","💼"],["skills","Compétences","⚡"],["certs","Certificats","🎓"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
  tag:"Disponible pour de nouvelles opportunités",
  words:["Animateur HSE","Prévention des risques","Formateur sécurité","Lutte contre l'incendie"],
  lead:"Rigoureux et pédagogue, j'agis sur le terrain pour prévenir les risques, former les équipes et faire vivre la culture sécurité en milieu industriel.",
@@ -211,10 +214,10 @@ fr:{dir:"ltr",lb:"العربية",
  quals:["Sens du détail","Leadership","Communication et pédagogie","Réactivité et initiative"],
  hEdu:"Formation",e1:"Diplôme de Superviseur en Qualité, Hygiène, Sécurité et Environnement (22/04/2025)",e2:"Baccalauréat — Lycée Fatima Azzahra",hLang:"Langues",
  lg:[["Arabe","Langue maternelle",100],["Anglais","Avancé",85],["Français","Avancé",85]],
- hGal:"Sur le terrain",sGal:"Touchez une photo pour l'agrandir.",hVid:"En action",sVid:"Touchez pour lire la vidéo.",
+ hCe:"Formations et attestations",sCe:"Touchez un document pour l’agrandir.",hGal:"Sur le terrain",sGal:"Touchez une photo pour l'agrandir.",hVid:"En action",sVid:"Touchez pour lire la vidéo.",
  hCt:"Travaillons ensemble",ctp:"Une opportunité, une question ? Je réponds vite.",copy:"Copier l'email",copied:"Email copié ✔",share:"Partager",wa:"WhatsApp",call:"Appeler"},
 ar:{dir:"rtl",lb:"Français",
- nav:[["exp","المسار","💼"],["skills","المهارات","⚡"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
+ nav:[["exp","المسار","💼"],["skills","المهارات","⚡"],["certs","الشهادات","🎓"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
  tag:"متاح لفرص جديدة",
  words:["منشط HSE","الوقاية من المخاطر","مكوّن في السلامة","مكافحة الحريق"],
  lead:"دقيق ومحب للتكوين، أشتغل في الميدان لمنع المخاطر وتكوين الفرق وترسيخ ثقافة السلامة في الوسط الصناعي.",
@@ -230,7 +233,7 @@ ar:{dir:"rtl",lb:"Français",
  quals:["الدقة","القيادة","التواصل والتكوين","السرعة والمبادرة"],
  hEdu:"التكوين",e1:"دبلوم مشرف في الجودة والصحة والسلامة والبيئة (22/04/2025)",e2:"الباكالوريا — ثانوية فاطمة الزهراء",hLang:"اللغات",
  lg:[["العربية","اللغة الأم",100],["الإنجليزية","متقدم",85],["الفرنسية","متقدم",85]],
- hGal:"في الميدان",sGal:"المس صورة لتكبيرها.",hVid:"أثناء العمل",sVid:"المس لتشغيل الفيديو.",
+ hCe:"التكوينات والشهادات",sCe:"المس وثيقة لتكبيرها.",hGal:"في الميدان",sGal:"المس صورة لتكبيرها.",hVid:"أثناء العمل",sVid:"المس لتشغيل الفيديو.",
  hCt:"لنشتغل معا",ctp:"فرصة أو سؤال؟ كنجاوب بسرعة.",copy:"نسخ الإيميل",copied:"تم نسخ الإيميل ✔",share:"مشاركة",wa:"واتساب",call:"اتصال"}
 };
 var cur=D.lang==="ar"?"ar":"fr";
@@ -272,6 +275,8 @@ function draw(){
  document.querySelectorAll(".nm").forEach(function(e){e.textContent=D.name||"Othmane Rabah"});
  var g=D.gallery||[];$("galg").innerHTML=g.map(function(x,i){return '<figure class="gi rv" data-i="'+i+'"><img src="'+x.src+'" alt="" loading="lazy"><figcaption>'+esc(x[cur]||x.fr||"")+"</figcaption></figure>"}).join("");$("gallery").hidden=!g.length;
  $("galg").querySelectorAll(".gi").forEach(function(f){f.onclick=function(){var x=g[+f.dataset.i];openBox('<img src="'+x.src+'" alt=""><p>'+esc(x[cur]||x.fr||"")+"</p>")}});
+ var ce=D.certs||[];$("ceg").innerHTML=ce.map(function(x,i){return '<figure class="gi ci rv" data-i="'+i+'"><img src="'+x.src+'" alt="" loading="lazy"><figcaption>'+esc(x[cur]||x.fr||"")+"</figcaption></figure>"}).join("");$("certs").hidden=!ce.length;
+ $("ceg").querySelectorAll(".ci").forEach(function(f){f.onclick=function(){var x=ce[+f.dataset.i];openBox('<img src="'+x.src+'" alt=""><p>'+esc(x[cur]||x.fr||"")+"</p>")}});
  var vs=D.videos||[];$("vidg").innerHTML=vs.map(function(x,i){return '<figure class="gi vi rv" data-i="'+i+'"><img src="'+x.poster+'" alt=""><div class="pl"><b>▶</b></div><figcaption>'+esc(x[cur]||x.fr)+"</figcaption></figure>"}).join("");$("videos").hidden=!vs.length;
  $("vidg").querySelectorAll(".vi").forEach(function(f){f.onclick=function(){var x=vs[+f.dataset.i];openBox('<video controls autoplay playsinline src="'+x.src+'"></video><p>'+esc(x[cur]||x.fr)+"</p>")}});
  var c=D.contact||{},h="",hb="";

@@ -165,7 +165,7 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
 </div></div>
 
 <main class="wrap">
-<section id="numbers" hidden><h2 data-k="hNum"></h2><p class="sub" data-k="sNum"></p><div class="grid" id="numgrid"></div></section>
+<section id="numbers" hidden><h2 data-k="hNum"></h2><p class="sub" data-k="sNum"></p><p class="sub" id="numper" hidden></p><div class="grid" id="numgrid"></div></section>
 
 <section id="exp"><h2 data-k="hExp"></h2><p class="sub" data-k="sExp"></p><div class="tl">
  <div class="card job rv"><h3>Animateur HSE — IMACAB</h3><div class="meta" data-k="m1"></div><ul data-l="j1"></ul><button class="more" type="button"></button></div>
@@ -193,8 +193,8 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
 <div class="toast" id="ts"></div>
 
 <script>
-var D={"name": "Othmane Rabah", "lang": "fr", "photo": "portrait.jpg", "nums": [], "gallery": [{"src": "incendie.jpg", "fr": "Équipements de lutte contre l'incendie", "ar": "معدات مكافحة الحريق"}, {"src": "equipe.jpg", "fr": "Avec l'équipe", "ar": "مع الفريق"}], "videos": [{"src": "alarme-incendie.mp4", "poster": "alarme-incendie.jpg", "fr": "Contrôle du système d'alarme incendie", "ar": "مراقبة منظومة إنذار الحريق"}, {"src": "incendie-formation.mp4", "poster": "incendie-formation.jpg", "fr": "Formation à la lutte contre l'incendie", "ar": "تكوين في مكافحة الحريق"}, {"src": "premiers-secours.mp4", "poster": "premiers-secours.jpg", "fr": "Formation aux premiers secours", "ar": "تكوين في الإسعافات الأولية"}, {"src": "immobilisation.mp4", "poster": "immobilisation.jpg", "fr": "Exercice d'immobilisation d'un blessé", "ar": "تمرين تثبيت مصاب"}], "certs": [{"src": "cert-seconde-intervention.jpg", "fr": "Équipier de Seconde Intervention · PROMANAG · 02 octobre 2026", "ar": "Équipier de Seconde Intervention (التدخل الثاني) · PROMANAG · 02 أكتوبر 2026"}, {"src": "attestation-evacuation.jpg", "fr": "Exercices d’évacuation · PROMANAG · 26 octobre 2026", "ar": "تمارين الإخلاء · PROMANAG · 26 أكتوبر 2026"}], "contact": {"linkedin": "https://www.linkedin.com/in/othmane-rabah-89a224370/", "phone": "0695046645", "email": "othmanerabah768@gmail.com"}};
-var NUMS=D.nums||[];
+var D={"name": "Othmane Rabah", "lang": "fr", "photo": "portrait.jpg", "nums": [], "gallery": [{"src": "incendie.jpg", "fr": "Équipements de lutte contre l'incendie", "ar": "معدات مكافحة الحريق"}, {"src": "equipe.jpg", "fr": "Avec l'équipe", "ar": "مع الفريق"}], "videos": [{"src": "alarme-incendie.mp4", "poster": "alarme-incendie.jpg", "fr": "Contrôle du système d'alarme incendie", "ar": "مراقبة منظومة إنذار الحريق"}, {"src": "incendie-formation.mp4", "poster": "incendie-formation.jpg", "fr": "Formation à la lutte contre l'incendie", "ar": "تكوين في مكافحة الحريق"}, {"src": "premiers-secours.mp4", "poster": "premiers-secours.jpg", "fr": "Formation aux premiers secours", "ar": "تكوين في الإسعافات الأولية"}, {"src": "immobilisation.mp4", "poster": "immobilisation.jpg", "fr": "Exercice d'immobilisation d'un blessé", "ar": "تمرين تثبيت مصاب"}], "certs": [{"src": "cert-superviseur-qhse.jpg", "fr": "Superviseur QHSE (Qualité, Hygiène, Sécurité, Environnement) · formation qualifiante de 4 mois · HD Services Consulting · 22 avril 2025", "ar": "مشرف QHSE (الجودة، الصحة، السلامة والبيئة) · تكوين تأهيلي لمدة 4 أشهر · HD Services Consulting · 22 أبريل 2025"}, {"src": "cert-seconde-intervention.jpg", "fr": "Équipier de Seconde Intervention · PROMANAG · 02 octobre 2026", "ar": "Équipier de Seconde Intervention (التدخل الثاني) · PROMANAG · 02 أكتوبر 2026"}, {"src": "attestation-evacuation.jpg", "fr": "Exercices d’évacuation · PROMANAG · 26 octobre 2026", "ar": "تمارين الإخلاء · PROMANAG · 26 أكتوبر 2026"}, {"src": "cert-sauvetage-secourisme.jpg", "fr": "Sauveteur Secouriste du Travail (SST) · 2 jours · HD Services Consulting · 22 avril 2025", "ar": "منقذ مسعف في العمل (SST) · يومان · HD Services Consulting · 22 أبريل 2025"}], "contact": {"linkedin": "https://www.linkedin.com/in/othmane-rabah-89a224370/", "phone": "0695046645", "email": "othmanerabah768@gmail.com"}};
+var NUMS=D.nums||[],PER=null;
 var $=function(i){return document.getElementById(i)};
 var T={
 fr:{dir:"ltr",lb:"العربية",
@@ -271,6 +271,7 @@ function draw(){
  document.querySelectorAll(".job").forEach(function(j){var b=j.querySelector(".more"),n=j.querySelectorAll("li").length;b.hidden=n<=3;b.textContent=j.classList.contains("open")?t.less:t.more;b.onclick=function(){j.classList.toggle("open");b.textContent=j.classList.contains("open")?t.less:t.more}});
  $("langs").innerHTML=t.lg.map(function(l){return '<div class="lb"><div><b>'+l[0]+"</b><span>"+l[1]+'</span></div><div class="bar"><i data-w="'+l[2]+'"></i></div></div>'}).join("");
  var n=$("numgrid");n.innerHTML=NUMS.map(function(x){return '<div class="card n rv"><div class="num" data-v="'+esc(x.v)+'">'+esc(x.v)+'</div><div class="nl">'+esc(x[cur]||x.fr)+"</div></div>"}).join("");$("numbers").hidden=!NUMS.length;
+ var np=$("numper");np.hidden=!PER;if(PER)np.textContent="📅 "+((PER.per&&(PER.per[cur]||PER.per.fr))||"")+(PER.upd?(cur==="ar"?" · آخر تحديث: ":" · mis à jour le ")+PER.upd:"");
  var ph=$("ph");if(D.photo){ph.src=D.photo;$("pw").classList.remove("noph")}else $("pw").classList.add("noph");
  document.querySelectorAll(".nm").forEach(function(e){e.textContent=D.name||"Othmane Rabah"});
  var g=D.gallery||[];$("galg").innerHTML=g.map(function(x,i){return '<figure class="gi rv" data-i="'+i+'"><img src="'+x.src+'" alt="" loading="lazy"><figcaption>'+esc(x[cur]||x.fr||"")+"</figcaption></figure>"}).join("");$("gallery").hidden=!g.length;
@@ -306,6 +307,8 @@ window.addEventListener("scroll",onScroll,{passive:true});
 var pw=$("pw");function tilt(x,y){var r=pw.getBoundingClientRect(),dx=(x-r.left)/r.width-.5,dy=(y-r.top)/r.height-.5;$("ph").style.transform="rotateY("+dx*18+"deg) rotateX("+-dy*18+"deg)"}
 pw.addEventListener("pointermove",function(e){tilt(e.clientX,e.clientY)});pw.addEventListener("pointerleave",function(){$("ph").style.transform=""});
 draw();onScroll();
+/* chiffres clés envoyés depuis l'app OSS (fichier chiffres.json) */
+try{fetch("chiffres.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.nums&&j.nums.length){NUMS=j.nums;PER=j;draw()}}).catch(function(){})}catch(e){}
 </script>
 </body>
 </html>

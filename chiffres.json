@@ -1,0 +1,24 @@
+{
+ "upd": "08/12/2026",
+ "per": {
+  "fr": "Depuis septembre 2025",
+  "ar": "منذ شتنبر 2025"
+ },
+ "nums": [
+  {
+   "v": "194",
+   "fr": "Écarts SST traités et clôturés",
+   "ar": "ملاحظات SST تمت معالجتها وإغلاقها"
+  },
+  {
+   "v": "89 %",
+   "fr": "Taux de clôture des écarts",
+   "ar": "نسبة إغلاق الملاحظات"
+  },
+  {
+   "v": "660",
+   "fr": "Équipements de lutte incendie suivis",
+   "ar": "معدات مكافحة الحريق تحت التتبع"
+  }
+ ]
+}

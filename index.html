@@ -575,7 +575,11 @@ var pw=$("pw");function tilt(x,y){var r=pw.getBoundingClientRect(),dx=(x-r.left)
 pw.addEventListener("pointermove",function(e){tilt(e.clientX,e.clientY)});pw.addEventListener("pointerleave",function(){$("ph").style.transform=""});
 draw();onScroll();
 /* chiffres clés envoyés depuis l'app OSS (fichier chiffres.json) */
-try{fetch("chiffres.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.nums&&j.nums.length){NUMS=j.nums;PER=j;draw()}}).catch(function(){})}catch(e){}
+/* 1) en direct depuis Supabase (l'app publie après chaque synchro), 2) sinon chiffres.json (ancienne méthode, gardée en secours) */
+function setNums(j){if(j&&j.nums&&j.nums.length){NUMS=j.nums;PER=j;draw();return true}return false}
+function numsFile(){return fetch("chiffres.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(setNums).catch(function(){})}
+try{var SBK="sb_publishable_Ht5r0tItJ92Y5fYVxDYJ9A_mob66cDr";
+ fetch("https://gxemyngyizlpebfhfeil.supabase.co/rest/v1/pf_stats?id=eq.main&select=data",{headers:{apikey:SBK,Authorization:"Bearer "+SBK},cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(a){if(!(a&&a[0]&&setNums(a[0].data)))numsFile()}).catch(numsFile)}catch(e){numsFile()}
 </script>
 </body>
 </html>

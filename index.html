@@ -83,6 +83,8 @@ h2{font-size:clamp(24px,5vw,32px);margin-bottom:6px;letter-spacing:-.01em}
 .card{background:var(--card);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--sh)}
 .num{font-size:clamp(38px,9vw,50px);font-weight:800;line-height:1.1;background:linear-gradient(90deg,var(--g2),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
 .nl{color:var(--mut);font-size:14px;margin-top:4px}
+.np{color:var(--mut);font-size:12px;margin-top:6px;opacity:.85}
+#numgrid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .card.n{transition:.25s}
 .card.n:hover{transform:translateY(-4px) rotate(-.6deg)}
 /* timeline */
@@ -508,7 +510,7 @@ function drawCases(t){
 var PM={i:0,n:0};
 function pmBuild(){var t=T[cur],c=D.contact||{},sl=[];
  sl.push('<div class="in sp"><img class="pp" src="'+D.photo+'" alt=""><div><div class="k">'+esc(t.tag)+"</div><h2>"+esc(D.name)+'</h2><p style="font-weight:800;color:#3fd2a0;opacity:1">'+esc(t.words.slice(0,3).join(" · "))+"</p><p>"+esc(t.lead)+"</p></div></div>");
- if(NUMS.length)sl.push('<div class="in"><div class="k">'+esc(t.hNum)+'</div><div class="ng">'+NUMS.map(function(x){return '<div><div class="big" dir="ltr">'+esc(x.v)+"</div><small>"+esc(numLbl(x))+"</small></div>"}).join("")+"</div>"+(PER?"<p>📅 "+esc(numLbl(PER.per||{}))+"</p>":"")+"</div>");
+ if(NUMS.length)sl.push('<div class="in"><div class="k">'+esc(t.hNum)+'</div><div class="ng">'+NUMS.map(function(x){return '<div><div class="big" dir="ltr">'+esc(x.v)+"</div><small>"+esc(numLbl(x))+(x.per?" · "+esc(numLbl(x.per)):"")+"</small></div>"}).join("")+"</div>"+(PER?"<p>📅 "+esc(numLbl(PER.per||{}))+"</p>":"")+"</div>");
  sl.push('<div class="in sp"><img class="ph2" src="oss/dashboard.jpg" alt=""><div><div class="k">'+esc(t.hOss)+"</div><h2>OSS</h2><p>"+esc(t.oLead)+"</p><ul>"+OSS.feat.slice(0,6).map(function(f){return "<li>"+f[0]+" "+esc(L3(f.slice(2))[0])+"</li>"}).join("")+"</ul></div></div>");
  CASES.forEach(function(c){var x=c[cur]||c.fr,v=c.fb.map(function(f,q){var n=NUMS[c.n[q]];return n&&n.v?n.v:f});
   sl.push('<div class="in sp"><img class="ph2" src="oss/'+c.img+'.jpg" alt=""><div><div class="k">'+esc(t.hRe)+"</div><h2>"+c.ic+" "+esc(x[0])+"</h2><p><b>"+t.reP+" · </b>"+esc(x[1])+"</p><p><b>"+t.reA+" · </b>"+esc(x[2])+'</p><div class="big" dir="ltr" style="font-size:clamp(40px,8vw,64px)">'+esc(v.join(" · "))+"</div><p>"+esc(x[3])+"</p></div></div>")});
@@ -532,7 +534,7 @@ function draw(){
  document.querySelectorAll("[data-c]").forEach(function(e){e.innerHTML=t[e.dataset.c].map(function(x){return '<span class="chip">'+esc(x)+"</span>"}).join("")});
  document.querySelectorAll(".job").forEach(function(j){var b=j.querySelector(".more"),n=j.querySelectorAll("li").length;b.hidden=n<=3;b.textContent=j.classList.contains("open")?t.less:t.more;b.onclick=function(){j.classList.toggle("open");b.textContent=j.classList.contains("open")?t.less:t.more}});
  $("langs").innerHTML=t.lg.map(function(l){return '<div class="lb"><div><b>'+l[0]+"</b><span>"+l[1]+'</span></div><div class="bar"><i data-w="'+l[2]+'"></i></div></div>'}).join("");
- var n=$("numgrid");n.innerHTML=NUMS.map(function(x){return '<div class="card n rv"><div class="num" data-v="'+esc(x.v)+'">'+esc(x.v)+'</div><div class="nl">'+esc(numLbl(x))+"</div></div>"}).join("");$("numbers").hidden=!NUMS.length;
+ var n=$("numgrid");n.innerHTML=NUMS.map(function(x){return '<div class="card n rv"><div class="num" data-v="'+esc(x.v)+'">'+esc(x.v)+'</div><div class="nl">'+esc(numLbl(x))+"</div>"+(x.per?'<div class="np">📅 '+esc(numLbl(x.per))+"</div>":"")+"</div>"}).join("");$("numbers").hidden=!NUMS.length;
  var np=$("numper");np.hidden=!PER;if(PER)np.textContent="📅 "+((PER.per&&numLbl(PER.per))||"")+(PER.upd?t.upd+PER.upd:"");
  var ph=$("ph");if(D.photo){ph.src=D.photo;ph.alt=D.name||"Othmane Rabah";$("pw").classList.remove("noph")}else $("pw").classList.add("noph");
  document.querySelectorAll(".nm").forEach(function(e){e.textContent=D.name||"Othmane Rabah"});

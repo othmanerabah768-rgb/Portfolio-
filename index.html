@@ -149,11 +149,62 @@ footer{padding:26px 0 40px;text-align:center;color:var(--mut);font-size:14px}
 /* bottom nav */
 .bn{position:fixed;bottom:10px;inset-inline:12px;z-index:25;display:flex;justify-content:space-around;background:var(--card);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:6px;box-shadow:var(--sh)}
 @media(min-width:760px){.bn{display:none}}
-.bn a{text-decoration:none;display:grid;justify-items:center;gap:0;padding:6px 10px;border-radius:16px;font-size:11px;color:var(--mut);min-width:60px;transition:.2s}
+.bn a{text-decoration:none;display:grid;justify-items:center;gap:0;padding:6px 6px;border-radius:16px;font-size:11px;color:var(--mut);min-width:50px;transition:.2s}
 .bn a b{font-size:19px;font-weight:400}
 .bn a.on{background:var(--acc2);color:var(--acc)}
 .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:#111;color:#fff;padding:10px 18px;border-radius:99px;font-size:14px;opacity:0;transition:.3s;z-index:60;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+/* OSS app showcase */
+.oh{position:relative;overflow:hidden;display:grid;gap:26px;align-items:center;background:linear-gradient(135deg,var(--g1),var(--g3));color:#fff;border:0;padding:26px}
+@media(min-width:800px){.oh{grid-template-columns:1.2fr 1fr;padding:36px}}
+.oh::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(#3fd2a066,transparent 70%);top:-120px;inset-inline-end:-80px;pointer-events:none}
+.oh .tag{background:#ffffff22;color:#fff}.oh .tag i{background:var(--hot)}
+.oh h3{font-size:clamp(26px,6vw,40px);line-height:1.1;margin:12px 0 6px;letter-spacing:-.02em}
+.oh h3 small{display:block;font-size:15px;font-weight:600;opacity:.8;letter-spacing:0;margin-top:6px}
+.oh p{opacity:.92;margin:10px 0 16px;max-width:52ch}
+.ost{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.ost div{background:#ffffff1a;border:1px solid #ffffff2e;border-radius:14px;padding:10px 8px;text-align:center}
+.ost b{display:block;font-size:22px;line-height:1.1}.ost span{font-size:11.5px;opacity:.85;line-height:1.3;display:block;margin-top:3px}
+.oh .chip{background:#ffffff1f;color:#fff;font-size:13px;padding:5px 12px}
+.oh .chip:hover{background:#fff;color:#0b3d3a}
+.oh .btns{margin-top:18px}
+.oh .btn{background:#fff;color:#0b3d3a;box-shadow:none}
+.oh .btn.o{background:#ffffff22;color:#fff;border-color:#ffffff55}
+.phn{position:relative;justify-self:center;width:min(250px,64vw);aspect-ratio:600/1299;border-radius:38px;padding:9px;background:#0b1512;box-shadow:0 30px 60px #0007,inset 0 0 0 2px #ffffff26;transform:rotate(-3deg);transition:transform .5s;cursor:zoom-in}
+.phn:hover{transform:rotate(0) scale(1.02)}
+html[dir=rtl] .phn{transform:rotate(3deg)}html[dir=rtl] .phn:hover{transform:none}
+.phn::before{content:"";position:absolute;top:15px;left:50%;width:68px;height:18px;margin-left:-34px;border-radius:12px;background:#0b1512;z-index:2}
+.phn .scr{position:relative;width:100%;height:100%;border-radius:30px;overflow:hidden;background:#123}
+.phn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.phn img.on{opacity:1}
+.phn .cap{position:absolute;bottom:-46px;inset-inline:0;text-align:center;font-size:13px;font-weight:700;opacity:.9}
+.pdots{display:flex;justify-content:center;gap:5px;margin-top:56px}
+.pdots i{width:7px;height:7px;border-radius:9px;background:#ffffff55;transition:.3s;cursor:pointer}
+.pdots i.on{width:20px;background:var(--hot)}
+.pcol{display:grid;justify-items:center}
+.fg{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:16px}
+.fc{position:relative;overflow:hidden;cursor:pointer;transition:.25s;display:flex;gap:12px;align-items:flex-start;padding:16px}
+.fc:hover{transform:translateY(-4px);border-color:var(--acc)}
+.fg .fc:last-child:nth-child(3n+1){grid-column:1/-1}
+.fc .ic{flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:var(--acc2)}
+.fc h4{font-size:16px;line-height:1.3}
+.fc p{color:var(--mut);font-size:13.5px;line-height:1.5;margin-top:3px}
+.fc .sw{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;color:var(--acc)}
+.osh{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 18px 18px;margin:18px -18px 0;scrollbar-width:none}
+.osh::-webkit-scrollbar{display:none}
+.osh figure{flex:0 0 160px;scroll-snap-align:center;margin:0;cursor:zoom-in;text-align:center}
+.osh .fr{border-radius:24px;padding:5px;background:#0b1512;box-shadow:var(--sh);transition:.25s}
+.osh figure:hover .fr{transform:translateY(-6px)}
+.osh img{width:100%;display:block;border-radius:19px;aspect-ratio:600/1299;object-fit:cover}
+.osh figcaption{font-size:12.5px;color:var(--mut);margin-top:8px;line-height:1.35}
+.ohw{margin-top:18px}
+.ohw h3{font-size:17px;margin-bottom:10px}
+.stp{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));counter-reset:s}
+.stp div{position:relative;padding:12px 12px 12px 46px;border-radius:14px;background:var(--bg);border:1px solid var(--line);font-size:13.5px;line-height:1.45}
+html[dir=rtl] .stp div{padding:12px 46px 12px 12px}
+.stp div::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:12px;top:12px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:12px;color:#fff;background:linear-gradient(135deg,var(--g2),var(--g3))}
+.stp b{display:block}
+.lbx img.tall{max-height:84vh}
 [hidden]{display:none!important}
 html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
@@ -183,6 +234,23 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
 
 <main class="wrap">
 <section id="numbers" hidden><h2 data-k="hNum"></h2><p class="sub" data-k="sNum"></p><p class="sub" id="numper" hidden></p><div class="grid" id="numgrid"></div></section>
+
+<section id="oss"><h2 data-k="hOss"></h2><p class="sub" data-k="sOss"></p>
+ <div class="card oh rv">
+  <div>
+   <span class="tag"><i></i><span data-k="oTag"></span></span>
+   <h3>OSS <small data-k="oSub"></small></h3>
+   <p data-k="oLead"></p>
+   <div class="ost" id="ost"></div>
+   <div class="chips" id="otech"></div>
+   <div class="btns"><a class="btn" href="#contact" data-k="oCta"></a><button class="btn o" type="button" id="otour" data-k="oTour"></button></div>
+  </div>
+  <div class="pcol"><div class="phn" id="phn"><div class="scr" id="pscr"></div><div class="cap" id="pcap"></div></div><div class="pdots" id="pdots"></div></div>
+ </div>
+ <div class="fg" id="ofg"></div>
+ <div class="osh" id="osh"></div>
+ <div class="card ohw rv"><h3 data-k="oHow"></h3><div class="stp" id="ostp"></div></div>
+</section>
 
 <section id="exp"><h2 data-k="hExp"></h2><p class="sub" data-k="sExp"></p><div class="tl">
  <div class="card job rv"><h3>Animateur HSE — IMACAB</h3><div class="meta" data-k="m1"></div><ul data-l="j1"></ul><button class="more" type="button"></button></div>
@@ -215,38 +283,44 @@ var NUMS=D.nums||[],PER=null;
 var $=function(i){return document.getElementById(i)};
 var T={
 fr:{dir:"ltr",lb:"العربية",
- nav:[["exp","Parcours","💼"],["skills","Compétences","⚡"],["certs","Certificats","🎓"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
+ nav:[["oss","OSS","📱"],["exp","Parcours","💼"],["skills","Compétences","⚡"],["certs","Certificats","🎓"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
  tag:"Disponible pour de nouvelles opportunités",
- words:["Animateur HSE","Prévention des risques","Formateur sécurité","Lutte contre l'incendie"],
+ words:["Animateur HSE","Prévention des risques","Formateur sécurité","Lutte contre l'incendie","Créateur de l'app OSS"],
  lead:"Rigoureux et pédagogue, j'agis sur le terrain pour prévenir les risques, former les équipes et faire vivre la culture sécurité en milieu industriel.",
  cta:"Me contacter",cta2:"Voir le terrain",
  hNum:"Chiffres clés",sNum:"Des résultats concrets, sans données personnelles.",
+ hOss:"Mon application : OSS",sOss:"Conçue et développée par moi, à partir de mes besoins réels sur le terrain.",oTag:"Projet personnel · conçu et développé par Othmane Rabah",oSub:"Sécurité · Prévention · Suivi",
+ oLead:"Une application mobile HSE complète : inspections incendie, checklists, écarts, plan d'action, rapports PDF, formation et assistant IA. Je l'utilise chaque jour pour piloter la prévention, même sans réseau.",
+ oCta:"Demander une démo",oTour:"▶ Visite guidée",oSee:"Voir l'écran ›",oHow:"Du terrain au rapport, en 4 étapes",
  hExp:"Parcours",sExp:"Du terrain, de la formation et de la prévention.",m1:"Casablanca, Maroc · 08/2025 – Présent",
  t2:"Stagiaire Animateur HSE — Art Service Pro",m2:"Agadir, Maroc · 24/04/2025 – 24/05/2025",
  more:"Voir tout ▾",less:"Réduire ▴",
  j1:["Veiller à l'application des règles HSE dans l'usine","Identifier les risques professionnels et proposer des actions de prévention","Contrôler le port des EPI","Réaliser des inspections HSE et signaler les situations dangereuses","Participer aux enquêtes d'incidents et au suivi des actions correctives","Animer des formations sécurité pour les nouveaux opérateurs","Suivre et contrôler le système de lutte contre l'incendie (extincteurs, RIA, alarmes)"],
  j2:["Mise en œuvre des règles HSE sur les chantiers","Sensibilisation des ouvriers aux bonnes pratiques","Vérification du port des EPI","Identification des risques et signalement des situations dangereuses","Participation aux inspections et réunions HSE","Aide au suivi des incidents et des actions correctives"],
  hSk:"Compétences",sSk:"Ce que j'apporte à une équipe.",sk1:"Compétences",sk2:"Qualités",
- skills:["Microsoft Office","Gestion de chantier","Proactivité","Sécurisation des chantiers","Gestion des priorités","Inspections HSE","Animation de formations","Lutte contre l'incendie"],
+ skills:["Développement d'applications web (PWA)","Microsoft Office","Gestion de chantier","Proactivité","Sécurisation des chantiers","Gestion des priorités","Inspections HSE","Animation de formations","Lutte contre l'incendie"],
  quals:["Sens du détail","Leadership","Communication et pédagogie","Réactivité et initiative"],
  hEdu:"Formation",e1:"Diplôme de Superviseur en Qualité, Hygiène, Sécurité et Environnement (22/04/2025)",e2:"Baccalauréat — Lycée Fatima Azzahra",e3:"Sauveteur Secouriste du Travail (SST), 2 jours — HD Services Consulting (22/04/2025)",e4:"Équipier de Seconde Intervention — PROMANAG (02/10/2026)",e5:"Exercices d’évacuation — PROMANAG (26/10/2026)",hLang:"Langues",
  lg:[["Arabe","Langue maternelle",100],["Anglais","Avancé",85],["Français","Avancé",85]],
  hCe:"Formations et attestations",sCe:"Touchez un document pour l’agrandir.",hGal:"Sur le terrain",sGal:"Touchez une photo pour l'agrandir.",hVid:"En action",sVid:"Touchez pour lire la vidéo.",
  hCt:"Travaillons ensemble",ctp:"Une opportunité, une question ? Je réponds vite.",copy:"Copier l'email",copied:"Email copié ✔",share:"Partager",wa:"WhatsApp",call:"Appeler"},
 ar:{dir:"rtl",lb:"Français",
- nav:[["exp","المسار","💼"],["skills","المهارات","⚡"],["certs","الشهادات","🎓"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
+ nav:[["oss","OSS","📱"],["exp","المسار","💼"],["skills","المهارات","⚡"],["certs","الشهادات","🎓"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
  tag:"متاح لفرص جديدة",
- words:["منشط HSE","الوقاية من المخاطر","مكوّن في السلامة","مكافحة الحريق"],
+ words:["منشط HSE","الوقاية من المخاطر","مكوّن في السلامة","مكافحة الحريق","مطور تطبيق OSS"],
  lead:"دقيق ومحب للتكوين، أشتغل في الميدان لمنع المخاطر وتكوين الفرق وترسيخ ثقافة السلامة في الوسط الصناعي.",
  cta:"تواصل معي",cta2:"شاهد الميدان",
  hNum:"أرقام",sNum:"نتائج ملموسة بلا معطيات شخصية.",
+ hOss:"تطبيقي: OSS",sOss:"صممتو وبرمجتو بنفسي، انطلاقا من حاجياتي الحقيقية فالميدان.",oTag:"مشروع شخصي · تصميم وبرمجة عثمان رباح",oSub:"Sécurité · Prévention · Suivi",
+ oLead:"تطبيق HSE كامل فالتيليفون: تفتيش معدات الحريق، checklists، الملاحظات، مخطط العمل، تقارير PDF، التكوين ومساعد ذكي. كنخدم بيه كل نهار باش نسير الوقاية، حتى بلا أنترنت.",
+ oCta:"اطلب عرض تجريبي",oTour:"▶ جولة فالتطبيق",oSee:"شوف الشاشة ›",oHow:"من الميدان للتقرير، ف4 مراحل",
  hExp:"المسار",sExp:"ميدان، تكوين، ووقاية.",m1:"الدار البيضاء، المغرب · 08/2025 – إلى اليوم",
  t2:"متدرب منشط HSE — Art Service Pro",m2:"أكادير، المغرب · 24/04/2025 – 24/05/2025",
  more:"عرض الكل ▾",less:"تقليص ▴",
  j1:["السهر على تطبيق قواعد الصحة والسلامة والبيئة بالمصنع","تحديد المخاطر المهنية واقتراح إجراءات وقائية","مراقبة ارتداء معدات الحماية الفردية","إجراء تفتيشات HSE والتبليغ عن الحالات الخطرة","المشاركة في التحقيق في الحوادث ومتابعة الإجراءات التصحيحية","تنشيط تكوينات السلامة للمشغلين الجدد","متابعة ومراقبة منظومة مكافحة الحريق (طفايات، RIA، إنذارات)"],
  j2:["تطبيق قواعد HSE في الأوراش","توعية العمال بأحسن ممارسات السلامة","التحقق من ارتداء معدات الحماية","تحديد المخاطر والتبليغ عن الحالات الخطرة","المشاركة في التفتيشات واجتماعات HSE","المساعدة في متابعة الحوادث والإجراءات التصحيحية"],
  hSk:"المهارات",sSk:"ما أقدمه للفريق.",sk1:"المهارات",sk2:"الصفات",
- skills:["Microsoft Office","تدبير الأوراش","المبادرة","تأمين الأوراش","تدبير الأولويات","تفتيشات HSE","تنشيط التكوينات","مكافحة الحريق"],
+ skills:["برمجة تطبيقات الويب (PWA)","Microsoft Office","تدبير الأوراش","المبادرة","تأمين الأوراش","تدبير الأولويات","تفتيشات HSE","تنشيط التكوينات","مكافحة الحريق"],
  quals:["الدقة","القيادة","التواصل والتكوين","السرعة والمبادرة"],
  hEdu:"التكوين",e1:"دبلوم مشرف في الجودة والصحة والسلامة والبيئة (22/04/2025)",e2:"الباكالوريا — ثانوية فاطمة الزهراء",e3:"منقذ مسعف في العمل (SST)، يومان — HD Services Consulting (22/04/2025)",e4:"Équipier de Seconde Intervention (التدخل الثاني) — PROMANAG (02/10/2026)",e5:"تمارين الإخلاء — PROMANAG (26/10/2026)",hLang:"اللغات",
  lg:[["العربية","اللغة الأم",100],["الإنجليزية","متقدم",85],["الفرنسية","متقدم",85]],
@@ -270,7 +344,7 @@ function countUp(e){var raw=e.dataset.v,m=raw.match(/^(\D*)(\d+(?:[.,]\d+)?)(.*)
  var to=parseFloat(m[2].replace(",",".")),t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1300),k=1-Math.pow(1-p,3);e.textContent=m[1]+Math.round(to*k)+m[3];if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
 /* lightbox */
 var LB={l:[],i:0};
-function showLB(){var x=LB.l[LB.i];$("lbi").innerHTML=(x.v?'<video controls autoplay playsinline src="'+x.src+'"></video>':'<img src="'+x.src+'" alt="">')+"<p>"+esc(x.cap)+'</p><p class="cnt">'+(LB.i+1)+" / "+LB.l.length+"</p>";$("lbx").classList.add("on");$("lbp").hidden=$("lbn").hidden=LB.l.length<2}
+function showLB(){var x=LB.l[LB.i];$("lbi").innerHTML=(x.v?'<video controls autoplay playsinline src="'+x.src+'"></video>':'<img src="'+x.src+'" alt=""'+(x.tall?' class="tall"':'')+'>')+"<p>"+esc(x.cap)+'</p><p class="cnt">'+(LB.i+1)+" / "+LB.l.length+"</p>";$("lbx").classList.add("on");$("lbp").hidden=$("lbn").hidden=LB.l.length<2}
 function openList(l,i){LB.l=l;LB.i=i;showLB()}
 function stepLB(d){var v=$("lbi").querySelector("video");if(v)v.pause();LB.i=(LB.i+d+LB.l.length)%LB.l.length;showLB()}
 function closeBox(){var v=$("lbi").querySelector("video");if(v)v.pause();$("lbx").classList.remove("on");$("lbi").innerHTML=""}
@@ -280,6 +354,38 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeBox();i
 var io=("IntersectionObserver"in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add("in");e.target.querySelectorAll("[data-v]").forEach(countUp);e.target.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"});io.unobserve(e.target)})},{threshold:.15}):null;
 function watch(){document.querySelectorAll(".rv:not(.in)").forEach(function(e){if(io)io.observe(e);else{e.classList.add("in");e.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"})}})}
 function waNum(p){var d=p.replace(/\D/g,"");if(d.indexOf("00")===0)d=d.slice(2);else if(d.charAt(0)==="0")d="212"+d.slice(1);return d}
+/* OSS : l'application HSE développée par Othmane (captures avec données de démonstration) */
+var OSS={
+ shots:[["splash","Écran d'accueil","شاشة البداية"],["accueil","Accueil : la journée en un coup d'œil","الرئيسية: اليوم في لمحة"],["dashboard","Dashboard et score SST du jour","لوحة القيادة ونقطة SST اليومية"],["mlci","MLCI : matériel de lutte contre l'incendie","MLCI: معدات مكافحة الحريق"],["checklist","Checklist mensuelle par zone","Checklist شهرية لكل منطقة"],["ecarts","Écarts : suivi, priorités, retards","الملاحظات: تتبع، أولويات، تأخر"],["plan-action","Plan d'action","مخطط العمل"],["rapport-pdf","Rapport mensuel PDF automatique","تقرير شهري PDF أوتوماتيكي"],["academie","Académie QHSE en arabe et en français","أكاديمية QHSE بالعربية والفرنسية"],["jeu-carte","Jeu « Aventure QHSE » avec Ossy","لعبة « مغامرة QHSE » مع Ossy"],["jeu-missions","Missions du jour, défis et cœurs","مهام اليوم، تحديات وقلوب"],["assistant-ia","Assistant IA : causeries, rapports, mails","مساعد ذكي: توعيات، تقارير، رسائل"]],
+ feat:[
+  ["📈","Dashboard et score SST","لوحة القيادة ونقطة SST","Un score du jour calculé à partir des écarts, du plan d'action, des checklists, du matériel et des mesures de pression.","نقطة يومية محسوبة من الملاحظات، مخطط العمل، الـ checklists، المعدات وقياسات الضغط.",2],
+  ["🧯","MLCI et checklists","MLCI و checklists","Parc d'extincteurs et RIA, échéances, pression RIA matin et après-midi, checklists par zone : une non-conformité crée l'écart toute seule.","تتبع الطفايات و RIA، الآجال، ضغط RIA صباحا ومساء، و checklists لكل منطقة: أي خلل كيتحول لملاحظة أوتوماتيكيا.",4],
+  ["⚠️","Écarts et plan d'action","الملاحظات ومخطط العمل","Priorités P1 à P3, responsables, échéances, photos avant / après, retards signalés et clôture tracée.","أولويات P1 حتى P3، مسؤولين، آجال، صور قبل / بعد، تنبيه بالتأخر وإغلاق موثق.",5],
+  ["📄","Rapports PDF","تقارير PDF","Rapport du jour, de la semaine, du mois ou de l'année, généré en un clic avec indicateurs et annexe photos.","تقرير اليوم، الأسبوع، الشهر أو السنة بضغطة وحدة، مع المؤشرات وملحق الصور.",7],
+  ["🎮","Académie et jeu avec Ossy","الأكاديمية واللعبة مع Ossy","Cours ISO 45001, 14001, 9001, APSAD et formation de formateurs, plus un jeu à étapes avec la mascotte Ossy pour apprendre en jouant.","دروس ISO 45001 و14001 و9001 و APSAD وتكوين المكونين، مع لعبة بمراحل والمسكوت Ossy باش نتعلمو ونحن كنلعبو.",9],
+  ["🤖","Assistant IA","المساعد الذكي","Rédige une causerie, un rapport ou un mail, résume la semaine et analyse une photo. Les clés restent protégées sur le serveur.","كيكتب توعية، تقرير أو رسالة، كيلخص الأسبوع وكيحلل صورة. المفاتيح محمية فالسيرفر.",11],
+  ["📶","Hors ligne et synchronisé","بلا أنترنت ومتزامن","Application installable (PWA) qui marche sans réseau sur le terrain, puis se synchronise dans le cloud (Supabase) avec les photos.","تطبيق كيتثبت فالتيليفون (PWA) وخدام بلا أنترنت فالميدان، ومن بعد كيتزامن مع السحابة (Supabase) بالصور.",0]],
+ stats:[["12+","modules métier","وحدة مهنية"],["0","réseau requis sur le terrain","أنترنت ضروري فالميدان"],["2","langues : FR / AR","لغات: FR / AR"]],
+ tech:["HTML · CSS · JavaScript","PWA · Service Worker","IndexedDB","Supabase","Edge Functions","IA Groq / Gemini","PDF Canvas","Tests Playwright","GitHub Actions"],
+ how:[["Constater sur le terrain","La checklist ou l'inspection signale un problème, avec photo.","كنلاحظ فالميدان","الـ checklist ولا التفتيش كيبين المشكل، بالصورة."],["Créer l'écart","L'écart est classé par priorité, avec responsable et échéance.","كنسجل الملاحظة","كتصنف حسب الأولوية، مع المسؤول والأجل."],["Suivre l'action","Le plan d'action signale les retards et Ossy rappelle quoi faire.","كنتبع الإجراء","مخطط العمل كيبين التأخر و Ossy كيفكر شنو خاصو يتدار."],["Rendre compte","Le rapport PDF et les chiffres clés de ce portfolio sortent de l'app.","كنقدم التقرير","التقرير PDF والأرقام اللي فهاد الـ portfolio خارجين من التطبيق."]]
+};
+var PH={i:0,tm:0};
+function phShow(i){var im=$("pscr").querySelectorAll("img"),d=$("pdots").querySelectorAll("i");if(!im.length)return;PH.i=(i+im.length)%im.length;im.forEach(function(x,k){x.classList.toggle("on",k===PH.i)});d.forEach(function(x,k){x.classList.toggle("on",k===PH.i)});var s=OSS.shots[PH.i];$("pcap").textContent=cur==="ar"?s[2]:s[1]}
+function phAuto(){clearInterval(PH.tm);if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;PH.tm=setInterval(function(){if(!document.hidden)phShow(PH.i+1)},2800)}
+function ossList(){return OSS.shots.map(function(s){return {src:"oss/"+s[0]+".jpg",cap:(cur==="ar"?s[2]:s[1]),tall:1}})}
+function drawOss(t){
+ if(!$("pscr").children.length){$("pscr").innerHTML=OSS.shots.map(function(s,k){return '<img src="oss/'+s[0]+'.jpg" alt="" '+(k>2?'loading="lazy"':"")+">"}).join("");$("pdots").innerHTML=OSS.shots.map(function(s,k){return '<i data-i="'+k+'"></i>'}).join("");
+  $("pdots").onclick=function(e){var k=e.target.dataset&&e.target.dataset.i;if(k!=null){phShow(+k);phAuto()}};$("phn").onclick=function(){openList(ossList(),PH.i)};phAuto()}
+ phShow(PH.i);
+ $("ost").innerHTML=OSS.stats.map(function(x){return '<div><b dir="ltr">'+x[0]+"</b><span>"+esc(cur==="ar"?x[2]:x[1])+"</span></div>"}).join("");
+ $("otech").innerHTML=OSS.tech.map(function(x){return '<span class="chip">'+esc(x)+"</span>"}).join("");
+ $("ofg").innerHTML=OSS.feat.map(function(f){var a=cur==="ar";return '<div class="card fc rv" data-i="'+f[5]+'"><div class="ic">'+f[0]+"</div><div><h4>"+esc(a?f[2]:f[1])+"</h4><p>"+esc(a?f[4]:f[3])+'</p><span class="sw">'+t.oSee+"</span></div></div>"}).join("");
+ $("ofg").querySelectorAll(".fc").forEach(function(c){c.onclick=function(){openList(ossList(),+c.dataset.i)}});
+ $("osh").innerHTML=OSS.shots.map(function(s,k){return '<figure data-i="'+k+'"><div class="fr"><img src="oss/'+s[0]+'.jpg" alt="" loading="lazy"></div><figcaption>'+esc(cur==="ar"?s[2]:s[1])+"</figcaption></figure>"}).join("");
+ $("osh").querySelectorAll("figure").forEach(function(f){f.onclick=function(){openList(ossList(),+f.dataset.i)}});
+ $("ostp").innerHTML=OSS.how.map(function(h){var a=cur==="ar";return "<div><b>"+esc(a?h[2]:h[0])+"</b>"+esc(a?h[3]:h[1])+"</div>"}).join("");
+ $("otour").onclick=function(){openList(ossList(),0)};
+}
 function draw(){
  var t=T[cur];
  root.lang=cur;root.dir=t.dir;$("lb").textContent=t.lb;
@@ -300,7 +406,7 @@ function draw(){
  $("ceg").querySelectorAll(".cc").forEach(function(f){f.onclick=function(){openList(ce.map(function(y){return {src:y.src,cap:y[cur]||y.fr||""}}),+f.dataset.i)}});
  var vs=D.videos||[];$("vidg").innerHTML=vs.map(function(x,i){return '<figure class="vi rv" data-i="'+i+'"><img src="'+x.poster+'" alt="" loading="lazy"><div class="pl"><b>▶</b></div><figcaption>'+esc(x[cur]||x.fr)+"</figcaption></figure>"}).join("");$("videos").hidden=!vs.length;
  $("vidg").querySelectorAll(".vi").forEach(function(f){f.onclick=function(){openList(vs.map(function(y){return {src:y.src,v:1,cap:y[cur]||y.fr||""}}),+f.dataset.i)}});
- var fa=[["📍","Casablanca"],["🏭","IMACAB"]];if(ce.length)fa.push(["🎓",ce.length+(cur==="ar"?" شهادات":" certificats")]);if(g.length)fa.push(["📸",g.length+(cur==="ar"?" صور ميدانية":" photos terrain")]);if(vs.length)fa.push(["🎬",vs.length+(cur==="ar"?" فيديوهات":" vidéos")]);
+ var fa=[["📍","Casablanca"],["🏭","IMACAB"],["📱",cur==="ar"?"مطور تطبيق OSS":"Créateur de l'app OSS"]];if(ce.length)fa.push(["🎓",ce.length+(cur==="ar"?" شهادات":" certificats")]);if(g.length)fa.push(["📸",g.length+(cur==="ar"?" صور ميدانية":" photos terrain")]);if(vs.length)fa.push(["🎬",vs.length+(cur==="ar"?" فيديوهات":" vidéos")]);
  $("facts").innerHTML=fa.map(function(x){return "<span>"+x[0]+" <b>"+esc(x[1])+"</b></span>"}).join("");
  var c=D.contact||{},h="",hb="";
  if(c.phone){var wn=waNum(c.phone);hb+='<a class="btn w" href="https://wa.me/'+wn+'" target="_blank" rel="noopener">💬 '+t.wa+"</a>";h+='<a class="btn w" href="https://wa.me/'+wn+'" target="_blank" rel="noopener">💬 '+t.wa+'</a><a class="btn" href="tel:+'+wn+'">📞 '+t.call+"</a>"}
@@ -312,6 +418,7 @@ function draw(){
  if($("cp"))$("cp").onclick=function(){var done=function(){toast(t.copied)};if(navigator.clipboard)navigator.clipboard.writeText(c.email).then(done,function(){toast(c.email)});else toast(c.email)};
  if($("sh"))$("sh").onclick=function(){navigator.share({title:document.title,url:location.href}).catch(function(){})};
  document.title=cur==="ar"?"عثمان رباح — منشط HSE":"Othmane Rabah — Animateur HSE";
+ drawOss(t);
  tw.i=0;tw.j=0;tw.del=0;type();watch();
 }
 /* navigation : never leave the page (works inside an iframe/preview too) */
@@ -320,7 +427,7 @@ $("lb").onclick=function(){cur=cur==="fr"?"ar":"fr";draw()};
 $("tb").onclick=function(){var n=root.dataset.theme==="dark"?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("pf-th",n)}catch(e){}};
 $("yr").textContent=new Date().getFullYear();
 /* scroll progress + active section */
-var secs=["exp","skills","gallery","contact"];
+var secs=["oss","exp","skills","gallery","contact"];
 function onScroll(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$("pg").style.transform="scaleX("+Math.min(1,p)+")";
  var act="";secs.forEach(function(s){var e=$(s);if(e&&!e.hidden&&e.getBoundingClientRect().top<window.innerHeight*.4)act=s});
  document.querySelectorAll("[data-s]").forEach(function(a){a.classList.toggle("on",a.dataset.s===act)})}

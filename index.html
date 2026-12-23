@@ -297,25 +297,6 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
 <main class="wrap">
 <section id="numbers" hidden><h2 data-k="hNum"></h2><p class="sub" data-k="sNum"></p><p class="sub" id="numper" hidden></p><div class="grid" id="numgrid"></div></section>
 
-<section id="oss"><h2 data-k="hOss"></h2><p class="sub" data-k="sOss"></p>
- <div class="card oh rv">
-  <div>
-   <span class="tag"><i></i><span data-k="oTag"></span></span>
-   <h3>OSS <small data-k="oSub"></small></h3>
-   <p data-k="oLead"></p>
-   <div class="ost" id="ost"></div>
-   <div class="chips" id="otech"></div>
-   <div class="btns"><a class="btn" href="#contact" data-k="oCta"></a><button class="btn o" type="button" id="otour" data-k="oTour"></button></div>
-  </div>
-  <div class="pcol"><div class="phn" id="phn"><div class="scr" id="pscr"></div><div class="cap" id="pcap"></div></div><div class="pdots" id="pdots"></div></div>
- </div>
- <div class="fg" id="ofg"></div>
- <div class="osh" id="osh"></div>
- <div class="card ohw rv"><h3 data-k="oHow"></h3><div class="stp" id="ostp"></div></div>
-</section>
-
-<section id="real"><h2 data-k="hRe"></h2><p class="sub" data-k="sRe"></p><div class="cs" id="csg"></div></section>
-
 <section id="exp"><h2 data-k="hExp"></h2><p class="sub" data-k="sExp"></p><div class="tl">
  <div class="card job rv"><h3>Animateur HSE — IMACAB</h3><div class="meta" data-k="m1"></div><ul data-l="j1"></ul><button class="more" type="button"></button></div>
  <div class="card job rv"><h3 data-k="t2"></h3><div class="meta" data-k="m2"></div><ul data-l="j2"></ul><button class="more" type="button"></button></div>
@@ -332,6 +313,25 @@ html[dir=rtl] body{font-family:"Noto Sans Arabic",system-ui,sans-serif}
 
 <section id="gallery" hidden><h2 data-k="hGal"></h2><p class="sub" data-k="sGal"></p><div class="mas" id="galg"></div></section>
 <section id="videos" hidden><h2 data-k="hVid"></h2><p class="sub" data-k="sVid"></p><div class="vs" id="vidg"></div></section>
+
+<section id="real"><h2 data-k="hRe"></h2><p class="sub" data-k="sRe"></p><div class="cs" id="csg"></div></section>
+
+<section id="oss"><h2 data-k="hOss"></h2><p class="sub" data-k="sOss"></p>
+ <div class="card oh rv">
+  <div>
+   <span class="tag"><i></i><span data-k="oTag"></span></span>
+   <h3>OSS <small data-k="oSub"></small></h3>
+   <p data-k="oLead"></p>
+   <div class="ost" id="ost"></div>
+   <div class="chips" id="otech"></div>
+   <div class="btns"><a class="btn" href="#contact" data-k="oCta"></a><button class="btn o" type="button" id="otour" data-k="oTour"></button></div>
+  </div>
+  <div class="pcol"><div class="phn" id="phn"><div class="scr" id="pscr"></div><div class="cap" id="pcap"></div></div><div class="pdots" id="pdots"></div></div>
+ </div>
+ <div class="fg" id="ofg"></div>
+ <div class="osh" id="osh"></div>
+ <div class="card ohw rv"><h3 data-k="oHow"></h3><div class="stp" id="ostp"></div></div>
+</section>
 
 <section id="contact"><div class="card ct rv"><h2 data-k="hCt"></h2><p data-k="ctp"></p><div class="btns" id="ctb"></div></div></section>
 </main>
@@ -354,7 +354,7 @@ var CV={fr:"cv/CV_Othmane_Rabah_FR.pdf",en:"cv/Resume_Othmane_Rabah_EN.pdf",ar:"
 var $=function(i){return document.getElementById(i)};
 var T={
 fr:{dir:"ltr",lb:"العربية",
- nav:[["oss","OSS","📱"],["exp","Parcours","💼"],["skills","Compétences","⚡"],["certs","Certificats","🎓"],["gallery","Terrain","📸"],["contact","Contact","✉️"]],
+ nav:[["exp","Parcours","💼"],["skills","Compétences","⚡"],["certs","Certificats","🎓"],["gallery","Terrain","📸"],["oss","OSS","📱"],["contact","Contact","✉️"]],
  tag:"Disponible pour de nouvelles opportunités",
  words:["Animateur HSE","Prévention des risques","Formateur sécurité","Lutte contre l'incendie","Créateur de l'app OSS"],
  lead:"Rigoureux et pédagogue, j'agis sur le terrain pour prévenir les risques, former les équipes et faire vivre la culture sécurité en milieu industriel.",
@@ -363,7 +363,7 @@ fr:{dir:"ltr",lb:"العربية",
  cvB:"📄 Télécharger mon CV",cvO:"CV en anglais",cvOl:"en",
  hRe:"Réalisations",sRe:"Trois cas concrets, mesurés avec mon application OSS.",reP:"Problème",reA:"Ce que j'ai fait",reR:"Résultat",pres:"🎬 Mode présentation",presH:"Touchez ou utilisez ← → · Échap pour quitter",dev:"Créateur de l'app OSS",nCert:" certificats",nPh:" photos terrain",nVid:" vidéos",upd:" · mis à jour le ",ttl:"Othmane Rabah — Animateur HSE",
  hOss:"Mon application : OSS",sOss:"Conçue et développée par moi, à partir de mes besoins réels sur le terrain.",oTag:"Projet personnel · conçu et développé par Othmane Rabah",oSub:"Sécurité · Prévention · Suivi",
- oLead:"Une application mobile HSE complète : inspections incendie, checklists, écarts, plan d'action, rapports PDF, formation et assistant IA. Je l'utilise chaque jour pour piloter la prévention, même sans réseau.",
+ oLead:"Une application mobile HSE complète : inspections incendie, checklists, écarts, plan d'action, rapports PDF, permis de travail et assistant IA. Je l'utilise chaque jour pour piloter la prévention, même sans réseau.",
  oCta:"Demander une démo",oTour:"▶ Visite guidée",oSee:"Voir l'écran ›",oHow:"Du terrain au rapport, en 4 étapes",
  hExp:"Parcours",sExp:"Du terrain, de la formation et de la prévention.",m1:"Casablanca, Maroc · 08/2025 – Présent",
  t2:"Stagiaire Animateur HSE — Art Service Pro",m2:"Agadir, Maroc · 24/04/2025 – 24/05/2025",
@@ -378,7 +378,7 @@ fr:{dir:"ltr",lb:"العربية",
  hCe:"Formations et attestations",sCe:"Touchez un document pour l’agrandir.",hGal:"Sur le terrain",sGal:"Touchez une photo pour l'agrandir.",hVid:"En action",sVid:"Touchez pour lire la vidéo.",
  hCt:"Travaillons ensemble",ctp:"Une opportunité, une question ? Je réponds vite.",copy:"Copier l'email",copied:"Email copié ✔",share:"Partager",wa:"WhatsApp",call:"Appeler"},
 ar:{dir:"rtl",lb:"Français",
- nav:[["oss","OSS","📱"],["exp","المسار","💼"],["skills","المهارات","⚡"],["certs","الشهادات","🎓"],["gallery","الميدان","📸"],["contact","تواصل","✉️"]],
+ nav:[["exp","المسار","💼"],["skills","المهارات","⚡"],["certs","الشهادات","🎓"],["gallery","الميدان","📸"],["oss","OSS","📱"],["contact","تواصل","✉️"]],
  tag:"متاح لفرص جديدة",
  words:["منشط HSE","الوقاية من المخاطر","مكوّن في السلامة","مكافحة الحريق","مطور تطبيق OSS"],
  lead:"دقيق ومحب للتكوين، أشتغل في الميدان لمنع المخاطر وتكوين الفرق وترسيخ ثقافة السلامة في الوسط الصناعي.",
@@ -387,7 +387,7 @@ ar:{dir:"rtl",lb:"Français",
  cvB:"📄 تحميل السيرة الذاتية",cvO:"بالفرنسية",cvOl:"fr",
  hRe:"إنجازات",sRe:"تلاتة ديال الحالات الملموسة، مقاسة بالتطبيق ديالي OSS.",reP:"المشكل",reA:"شنو درت",reR:"النتيجة",pres:"🎬 وضع العرض",presH:"المس أو استعمل ← → · Échap للخروج",dev:"مطور تطبيق OSS",nCert:" شهادات",nPh:" صور ميدانية",nVid:" فيديوهات",upd:" · آخر تحديث: ",ttl:"عثمان رباح — منشط HSE",
  hOss:"تطبيقي: OSS",sOss:"صممتو وبرمجتو بنفسي، انطلاقا من حاجياتي الحقيقية فالميدان.",oTag:"مشروع شخصي · تصميم وبرمجة عثمان رباح",oSub:"Sécurité · Prévention · Suivi",
- oLead:"تطبيق HSE كامل فالتيليفون: تفتيش معدات الحريق، checklists، الملاحظات، مخطط العمل، تقارير PDF، التكوين ومساعد ذكي. كنخدم بيه كل نهار باش نسير الوقاية، حتى بلا أنترنت.",
+ oLead:"تطبيق HSE كامل فالتيليفون: تفتيش معدات الحريق، checklists، الملاحظات، مخطط العمل، تقارير PDF، رخص العمل ومساعد ذكي. كنخدم بيه كل نهار باش نسير الوقاية، حتى بلا أنترنت.",
  oCta:"اطلب عرض تجريبي",oTour:"▶ جولة فالتطبيق",oSee:"شوف الشاشة ›",oHow:"من الميدان للتقرير، ف4 مراحل",
  hExp:"المسار",sExp:"ميدان، تكوين، ووقاية.",m1:"الدار البيضاء، المغرب · 08/2025 – إلى اليوم",
  t2:"متدرب منشط HSE — Art Service Pro",m2:"أكادير، المغرب · 24/04/2025 – 24/05/2025",
@@ -402,7 +402,7 @@ ar:{dir:"rtl",lb:"Français",
  hCe:"التكوينات والشهادات",sCe:"المس وثيقة لتكبيرها.",hGal:"في الميدان",sGal:"المس صورة لتكبيرها.",hVid:"أثناء العمل",sVid:"المس لتشغيل الفيديو.",
  hCt:"لنشتغل معا",ctp:"فرصة أو سؤال؟ كنجاوب بسرعة.",copy:"نسخ الإيميل",copied:"تم نسخ الإيميل ✔",share:"مشاركة",wa:"واتساب",call:"اتصال"},
 en:{dir:"ltr",
- nav:[["oss","OSS","📱"],["exp","Experience","💼"],["skills","Skills","⚡"],["certs","Certificates","🎓"],["gallery","On site","📸"],["contact","Contact","✉️"]],
+ nav:[["exp","Experience","💼"],["skills","Skills","⚡"],["certs","Certificates","🎓"],["gallery","On site","📸"],["oss","OSS","📱"],["contact","Contact","✉️"]],
  tag:"Open to new opportunities",
  words:["HSE Officer","Risk prevention","Safety trainer","Firefighting","Creator of the OSS app"],
  lead:"Rigorous and a natural teacher, I work on the shop floor to prevent risks, train teams and build a living safety culture in industry.",
@@ -410,7 +410,7 @@ en:{dir:"ltr",
  cvB:"📄 Download my resume",cvO:"CV in French",cvOl:"fr",
  hRe:"Achievements",sRe:"Three real cases, measured with my OSS app.",reP:"Problem",reA:"What I did",reR:"Result",pres:"🎬 Presentation mode",presH:"Tap or use ← → · Esc to exit",dev:"Creator of the OSS app",nCert:" certificates",nPh:" field photos",nVid:" videos",upd:" · updated ",ttl:"Othmane Rabah — HSE Officer",
  hOss:"My app: OSS",sOss:"Designed and built by me, from my real needs on the shop floor.",oTag:"Personal project · designed and built by Othmane Rabah",oSub:"Safety · Prevention · Follow-up",
- oLead:"A complete mobile HSE app: fire equipment inspections, checklists, findings, action plan, PDF reports, training and an AI assistant. I use it every day to drive prevention, even offline.",
+ oLead:"A complete mobile HSE app: fire equipment inspections, checklists, findings, action plan, PDF reports, work permits and an AI assistant. I use it every day to drive prevention, even offline.",
  oCta:"Request a demo",oTour:"▶ Guided tour",oSee:"See the screen ›",oHow:"From the shop floor to the report, in 4 steps",
  hNum:"Key figures",sNum:"Real results, no personal data.",
  hExp:"Experience",sExp:"Field work, training and prevention.",m1:"Casablanca, Morocco · 08/2025 – Present",
@@ -455,14 +455,14 @@ function watch(){document.querySelectorAll(".rv:not(.in)").forEach(function(e){i
 function waNum(p){var d=p.replace(/\D/g,"");if(d.indexOf("00")===0)d=d.slice(2);else if(d.charAt(0)==="0")d="212"+d.slice(1);return d}
 /* OSS : l'application HSE développée par Othmane (captures avec données de démonstration) */
 var OSS={
- shots:[["splash","Écran d'accueil","شاشة البداية","Splash screen"],["accueil","Accueil : la journée en un coup d'œil","الرئيسية: اليوم في لمحة","Home: the day at a glance"],["dashboard","Dashboard et score SST du jour","لوحة القيادة ونقطة SST اليومية","Dashboard and daily safety score"],["mlci","MLCI : matériel de lutte contre l'incendie","MLCI: معدات مكافحة الحريق","Firefighting equipment"],["checklist","Checklist mensuelle par zone","Checklist شهرية لكل منطقة","Monthly checklist by area"],["ecarts","Écarts : suivi, priorités, retards","الملاحظات: تتبع، أولويات، تأخر","Findings: tracking, priorities, delays"],["plan-action","Plan d'action","مخطط العمل","Action plan"],["rapport-pdf","Rapport mensuel PDF automatique","تقرير شهري PDF أوتوماتيكي","Automatic monthly PDF report"],["academie","Académie QHSE en arabe et en français","أكاديمية QHSE بالعربية والفرنسية","QHSE Academy in Arabic and French"],["jeu-carte","Jeu « Aventure QHSE » avec Ossy","لعبة « مغامرة QHSE » مع Ossy","“QHSE Adventure” game with Ossy"],["jeu-missions","Missions du jour, défis et cœurs","مهام اليوم، تحديات وقلوب","Daily missions, challenges and hearts"],["assistant-ia","Assistant IA : causeries, rapports, mails","مساعد ذكي: توعيات، تقارير، رسائل","AI assistant: safety talks, reports, emails"]],
+ shots:[["splash","Écran d'accueil","شاشة البداية","Splash screen"],["accueil","Accueil : la journée en un coup d'œil","الرئيسية: اليوم في لمحة","Home: the day at a glance"],["dashboard","Dashboard et score SST du jour","لوحة القيادة ونقطة SST اليومية","Dashboard and daily safety score"],["mlci","MLCI : matériel de lutte contre l'incendie","MLCI: معدات مكافحة الحريق","Firefighting equipment"],["checklist","Checklist mensuelle par zone","Checklist شهرية لكل منطقة","Monthly checklist by area"],["ecarts","Écarts : suivi, priorités, retards","الملاحظات: تتبع، أولويات، تأخر","Findings: tracking, priorities, delays"],["plan-action","Plan d'action","مخطط العمل","Action plan"],["rapport-pdf","Rapport mensuel PDF automatique","تقرير شهري PDF أوتوماتيكي","Automatic monthly PDF report"],["permis","Permis de travail rempli avec Ossy, question par question","رخصة العمل كتعمر مع Ossy، سؤال بسؤال","Work permit filled in with Ossy, one question at a time"],["ossy-normes","Ossy répond aux questions sur les normes","Ossy كيجاوب على الأسئلة ديال المعايير","Ossy answers questions about the standards"],["assistant-ia","Assistant IA : causeries, rapports, mails","مساعد ذكي: توعيات، تقارير، رسائل","AI assistant: safety talks, reports, emails"]],
  feat:[
   ["📈",2,["Dashboard et score SST","Un score du jour calculé à partir des écarts, du plan d'action, des checklists, du matériel et des mesures de pression."],["لوحة القيادة ونقطة SST","نقطة يومية محسوبة من الملاحظات، مخطط العمل، الـ checklists، المعدات وقياسات الضغط."],["Dashboard and safety score","A daily score built from findings, the action plan, checklists, equipment and pressure readings."]],
   ["🧯",4,["MLCI et checklists","Parc d'extincteurs et RIA, échéances, pression RIA matin et après-midi, checklists par zone : une non-conformité crée l'écart toute seule."],["MLCI و checklists","تتبع الطفايات و RIA، الآجال، ضغط RIA صباحا ومساء، و checklists لكل منطقة: أي خلل كيتحول لملاحظة أوتوماتيكيا."],["Fire equipment and checklists","Extinguishers and fire hoses, due dates, twice-daily hose pressure, checklists by area: a non-conformity creates the finding by itself."]],
   ["⚠️",5,["Écarts et plan d'action","Priorités P1 à P3, responsables, échéances, photos avant / après, retards signalés et clôture tracée."],["الملاحظات ومخطط العمل","أولويات P1 حتى P3، مسؤولين، آجال، صور قبل / بعد، تنبيه بالتأخر وإغلاق موثق."],["Findings and action plan","P1 to P3 priorities, owners, due dates, before / after photos, overdue alerts and traceable closure."]],
   ["📄",7,["Rapports PDF","Rapport du jour, de la semaine, du mois ou de l'année, généré en un clic avec indicateurs et annexe photos."],["تقارير PDF","تقرير اليوم، الأسبوع، الشهر أو السنة بضغطة وحدة، مع المؤشرات وملحق الصور."],["PDF reports","Daily, weekly, monthly or yearly report in one tap, with indicators and a photo appendix."]],
-  ["🎮",9,["Académie et jeu avec Ossy","Cours ISO 45001, 14001, 9001, APSAD et formation de formateurs, plus un jeu à étapes avec la mascotte Ossy pour apprendre en jouant."],["الأكاديمية واللعبة مع Ossy","دروس ISO 45001 و14001 و9001 و APSAD وتكوين المكونين، مع لعبة بمراحل والمسكوت Ossy باش نتعلمو ونحن كنلعبو."],["Academy and game with Ossy","ISO 45001, 14001, 9001, APSAD and train-the-trainer courses, plus a level-based game with the Ossy mascot."]],
-  ["🤖",11,["Assistant IA","Rédige une causerie, un rapport ou un mail, résume la semaine et analyse une photo. Les clés restent protégées sur le serveur."],["المساعد الذكي","كيكتب توعية، تقرير أو رسالة، كيلخص الأسبوع وكيحلل صورة. المفاتيح محمية فالسيرفر."],["AI assistant","Drafts a safety talk, a report or an email, sums up the week and analyses a photo. API keys stay protected on the server."]],
+  ["🪪",8,["Permis et normes avec Ossy","La mascotte Ossy remplit un permis de travail question par question et répond sur ISO 45001, 14001, 9001 et APSAD, en arabe et en français, même sans réseau."],["رخص العمل والمعايير مع Ossy","المسكوت Ossy كيعمر رخصة العمل سؤال بسؤال، وكيجاوب على ISO 45001 و14001 و9001 و APSAD بالعربية والفرنسية، حتى بلا أنترنت."],["Permits and standards with Ossy","The Ossy mascot fills in a work permit one question at a time and answers on ISO 45001, 14001, 9001 and APSAD, in Arabic and French, even offline."]],
+  ["🤖",10,["Assistant IA","Rédige une causerie, un rapport ou un mail, résume la semaine et analyse une photo. Les clés restent protégées sur le serveur."],["المساعد الذكي","كيكتب توعية، تقرير أو رسالة، كيلخص الأسبوع وكيحلل صورة. المفاتيح محمية فالسيرفر."],["AI assistant","Drafts a safety talk, a report or an email, sums up the week and analyses a photo. API keys stay protected on the server."]],
   ["📶",0,["Hors ligne et synchronisé","Application installable (PWA) qui marche sans réseau sur le terrain, puis se synchronise dans le cloud (Supabase) avec les photos."],["بلا أنترنت ومتزامن","تطبيق كيتثبت فالتيليفون (PWA) وخدام بلا أنترنت فالميدان، ومن بعد كيتزامن مع السحابة (Supabase) بالصور."],["Offline and synced","Installable app (PWA) that works without network on site, then syncs to the cloud (Supabase) with photos."]]],
  stats:[["12+","modules métier","وحدة مهنية","business modules"],["0","réseau requis sur le terrain","أنترنت ضروري فالميدان","network needed on site"],["3","langues : FR / AR / EN","لغات: FR / AR / EN","languages: FR / AR / EN"]],
  tech:["HTML · CSS · JavaScript","PWA · Service Worker","IndexedDB","Supabase","Edge Functions","IA Groq / Gemini","PDF Canvas","Tests Playwright","GitHub Actions"],
@@ -515,11 +515,11 @@ var PM={i:0,n:0};
 function pmBuild(){var t=T[cur],c=D.contact||{},sl=[];
  sl.push('<div class="in sp"><img class="pp" src="'+D.photo+'" alt=""><div><div class="k">'+esc(t.tag)+"</div><h2>"+esc(D.name)+'</h2><p style="font-weight:800;color:#3fd2a0;opacity:1">'+esc(t.words.slice(0,3).join(" · "))+"</p><p>"+esc(t.lead)+"</p></div></div>");
  if(NUMS.length)sl.push('<div class="in"><div class="k">'+esc(t.hNum)+'</div><div class="ng">'+NUMS.map(function(x){return '<div><div class="big" dir="ltr">'+esc(x.v)+"</div><small>"+esc(numLbl(x))+(x.per?" · "+esc(numLbl(x.per)):"")+"</small></div>"}).join("")+"</div>"+(PER?"<p>📅 "+esc(numLbl(PER.per||{}))+"</p>":"")+"</div>");
- sl.push('<div class="in sp"><img class="ph2" src="oss/dashboard.jpg" alt=""><div><div class="k">'+esc(t.hOss)+"</div><h2>OSS</h2><p>"+esc(t.oLead)+"</p><ul>"+OSS.feat.slice(0,6).map(function(f){return "<li>"+f[0]+" "+esc(L3(f.slice(2))[0])+"</li>"}).join("")+"</ul></div></div>");
- CASES.forEach(function(c){var x=c[cur]||c.fr,v=caseVals(c);
-  sl.push('<div class="in sp"><img class="ph2" src="oss/'+c.img+'.jpg" alt=""><div><div class="k">'+esc(t.hRe)+"</div><h2>"+c.ic+" "+esc(x[0])+"</h2><p><b>"+t.reP+" · </b>"+esc(x[1])+"</p><p><b>"+t.reA+" · </b>"+esc(x[2])+"</p>"+(v.length?'<div class="big" dir="ltr" style="font-size:clamp(40px,8vw,64px)">'+esc(v.join(" · "))+"</div><p>"+esc(x[3])+"</p>":"")+"</div></div>")});
  sl.push('<div class="in"><div class="k">'+esc(t.hExp)+'</div><h2>Animateur HSE — IMACAB</h2><ul>'+t.j1.slice(0,5).map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul></div>");
  var ce=D.certs||[];if(ce.length)sl.push('<div class="in"><div class="k">'+esc(t.hCe)+'</div><div class="cg2">'+ce.map(function(x){var q=(x[cur]||x.fr).split(" · ");return '<div><img src="'+x.src+'" alt=""><small>'+esc(q[0])+"</small></div>"}).join("")+"</div></div>");
+ CASES.forEach(function(c){var x=c[cur]||c.fr,v=caseVals(c);
+  sl.push('<div class="in sp"><img class="ph2" src="oss/'+c.img+'.jpg" alt=""><div><div class="k">'+esc(t.hRe)+"</div><h2>"+c.ic+" "+esc(x[0])+"</h2><p><b>"+t.reP+" · </b>"+esc(x[1])+"</p><p><b>"+t.reA+" · </b>"+esc(x[2])+"</p>"+(v.length?'<div class="big" dir="ltr" style="font-size:clamp(40px,8vw,64px)">'+esc(v.join(" · "))+"</div><p>"+esc(x[3])+"</p>":"")+"</div></div>")});
+ sl.push('<div class="in sp"><img class="ph2" src="oss/dashboard.jpg" alt=""><div><div class="k">'+esc(t.hOss)+"</div><h2>OSS</h2><p>"+esc(t.oLead)+"</p><ul>"+OSS.feat.slice(0,6).map(function(f){return "<li>"+f[0]+" "+esc(L3(f.slice(2))[0])+"</li>"}).join("")+"</ul></div></div>");
  sl.push('<div class="in"><div class="k">Contact</div><h2>'+esc(t.hCt)+"</h2><p>"+esc(t.ctp)+'</p><div class="btns">'+(c.phone?'<a class="btn w" href="https://wa.me/'+waNum(c.phone)+'" target="_blank" rel="noopener">💬 '+t.wa+"</a>":"")+(c.linkedin?'<a class="btn o" style="color:#fff;background:#ffffff22;border-color:#ffffff55" href="'+esc(c.linkedin)+'" target="_blank" rel="noopener">in LinkedIn</a>':"")+"</div></div>");
  $("pms").innerHTML=sl.map(function(h){return '<div class="sl">'+h+"</div>"}).join("");PM.n=sl.length;$("pmh").textContent=t.presH}
 function pmGo(i){PM.i=Math.max(0,Math.min(PM.n-1,i));$("pms").querySelectorAll(".sl").forEach(function(e,k){e.classList.toggle("on",k===PM.i)});$("pmn").textContent=(PM.i+1)+" / "+PM.n;$("pmbar").style.width=((PM.i+1)/PM.n*100)+"%"}
@@ -548,7 +548,7 @@ function draw(){
  $("ceg").querySelectorAll(".cc").forEach(function(f){f.onclick=function(){openList(ce.map(function(y){return {src:y.src,cap:y[cur]||y.fr||""}}),+f.dataset.i)}});
  var vs=D.videos||[];$("vidg").innerHTML=vs.map(function(x,i){return '<figure class="vi rv" data-i="'+i+'"><img src="'+x.poster+'" alt="'+esc(x[cur]||x.fr)+'" loading="lazy"><div class="pl"><b>▶</b></div><figcaption>'+esc(x[cur]||x.fr)+"</figcaption></figure>"}).join("");$("videos").hidden=!vs.length;
  $("vidg").querySelectorAll(".vi").forEach(function(f){f.onclick=function(){openList(vs.map(function(y){return {src:y.src,v:1,cap:y[cur]||y.fr||""}}),+f.dataset.i)}});
- var fa=[["📍","Casablanca"],["🏭","IMACAB"],["📱",t.dev]];if(ce.length)fa.push(["🎓",ce.length+t.nCert]);if(g.length)fa.push(["📸",g.length+t.nPh]);if(vs.length)fa.push(["🎬",vs.length+t.nVid]);
+ var fa=[["📍","Casablanca"],["🏭","IMACAB"]];if(ce.length)fa.push(["🎓",ce.length+t.nCert]);if(g.length)fa.push(["📸",g.length+t.nPh]);if(vs.length)fa.push(["🎬",vs.length+t.nVid]);fa.push(["📱",t.dev]);
  $("facts").innerHTML=fa.map(function(x){return "<span>"+x[0]+" <b>"+esc(x[1])+"</b></span>"}).join("");
  var c=D.contact||{},h="",hb="";
  if(c.phone){var wn=waNum(c.phone);hb+='<a class="btn w" href="https://wa.me/'+wn+'" target="_blank" rel="noopener">💬 '+t.wa+"</a>";h+='<a class="btn w" href="https://wa.me/'+wn+'" target="_blank" rel="noopener">💬 '+t.wa+'</a><a class="btn" href="tel:+'+wn+'">📞 '+t.call+"</a>"}
@@ -571,7 +571,7 @@ $("lb").onclick=function(e){var l=e.target.dataset&&e.target.dataset.lg;if(l&&l!
 $("tb").onclick=function(){var n=root.dataset.theme==="dark"?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("pf-th",n)}catch(e){}};
 $("yr").textContent=new Date().getFullYear();
 /* scroll progress + active section */
-var secs=["oss","exp","skills","gallery","contact"];
+var secs=["exp","skills","certs","gallery","oss","contact"];
 function onScroll(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$("pg").style.transform="scaleX("+Math.min(1,p)+")";
  var act="";secs.forEach(function(s){var e=$(s);if(e&&!e.hidden&&e.getBoundingClientRect().top<window.innerHeight*.4)act=s});
  document.querySelectorAll("[data-s]").forEach(function(a){a.classList.toggle("on",a.dataset.s===act)})}
